@@ -9,66 +9,96 @@
    "countries": [
     "AD"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AD-v1.bin",
-   "sha256": "4b5e7b60e66b7e7e8bcbcd5b7e7c2d13827bbcecb8a412ac2700260fc755b400",
-   "size": 15853,
-   "tag": "data-2026-12-07"
+   "sha256": "184c50c8fe8ab2ef8b06639e6a469bfd03d6244c08453f8eda30a0334c973240",
+   "size": 15871,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AD-v2.bin",
+    "sha256": "48d26e20b044fb09cb605bff3ff9ebe89de41638a128de2e2467dbf19fa71d9c",
+    "size": 32110
+   }
   },
   "AF": {
    "continent": "asia",
    "countries": [
     "AF"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AF-v1.bin",
-   "sha256": "636c9dc9e03b7bc2bb527630d963a142f27e34efe79f6e016e832af78bdb33ff",
-   "size": 1435279,
-   "tag": "data-2026-12-07"
+   "sha256": "0139fca89edcb6067f490c205b595cf81f0c64812dc095589e28f2e7bd624bd2",
+   "size": 1435891,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AF-v2.bin",
+    "sha256": "ba6a6186f7d6a7ef7d53886f6688c35b4cf15f37c0496c5e3fedd43802e81ad5",
+    "size": 2061301
+   }
   },
   "AL": {
    "continent": "europe",
    "countries": [
     "AL"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AL-v1.bin",
-   "sha256": "40dc3beba1fb1b20a20d0b0f69c78e2860d689f6630c87cff7d4a6acef2e6e1c",
-   "size": 321058,
-   "tag": "data-2026-12-07"
+   "sha256": "2184beae9df2bcd0f6ba0621ec1524f6e9bb4c40932b8406b231055d2fdf35b4",
+   "size": 321055,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AL-v2.bin",
+    "sha256": "446d79438f5dbc14db156bc814942f629129d5b8ebf9d1fb3f8e53c9bd0c18f5",
+    "size": 435773
+   }
   },
   "AM": {
    "continent": "asia",
    "countries": [
     "AM"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AM-v1.bin",
-   "sha256": "24a67c279edc75eb72ef13548fef6f335d229e7a40a5c4b40ec098e20c2a73a0",
-   "size": 184844,
-   "tag": "data-2026-12-07"
+   "sha256": "5b594f63cc68a32be4fd4fa3cb784a5cff96dfbee8c87012fc3b4b08c9fbbf2f",
+   "size": 184862,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AM-v2.bin",
+    "sha256": "2610fda3ed6cc5c1cad24b3a4aea2484a4752ea33d2a14b0e4e57634e7fecef9",
+    "size": 457874
+   }
   },
   "AO": {
    "continent": "africa",
    "countries": [
     "AO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AO-v1.bin",
-   "sha256": "7d045b765fdaa0f6d038d7c1e40107ceb399b99c46e2de051a82444201eeb66e",
-   "size": 320056,
-   "tag": "data-2026-12-07"
+   "sha256": "7df19a1491cd4d443a1a681a0c8f3ec2fa7daa051d5c71a369fdadfed8c678bb",
+   "size": 320074,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AO-v2.bin",
+    "sha256": "4f2e9f5635185830603c99bddc8b5a40cb5b3641f0ed4145591d8ef8c85cf981",
+    "size": 795420
+   }
   },
   "AR": {
    "continent": "south-america",
    "countries": [
     "AR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AR-v1.bin",
-   "sha256": "397bce1070e9b3b70b83d8516a2dbaae514460742fcb96ac08e0aa3b205ac411",
-   "size": 3584771,
-   "tag": "data-2026-12-07"
+   "sha256": "117c938d47949702e2e4a9b9467d373a394cf4dabce145622a4504700e735575",
+   "size": 3595508,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AR-v2.bin",
+    "sha256": "6a0551544cd19d588f9b9f381f0bfce6a202856ab1ff5b94fef0850d189cb4a1",
+    "size": 8469486
+   }
   },
   "AS": {
    "continent": "oceania",
@@ -77,11 +107,16 @@
     "GU",
     "MP"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AS-v1.bin",
-   "sha256": "b86e866d0b523ca7bd575128089ebf487cf301dc9633be3a55a0f59ec90a8e58",
+   "sha256": "e7ebb26f12b4e6af02768d5d0f10db2eeae668f4e1483139c04c425730749360",
    "size": 3110,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AS-v2.bin",
+    "sha256": "2d7b42e5e401ec410e9f1f1b48533d7a13c3b53116b5dcb53c79c2ce59453f17",
+    "size": 32123
+   }
   },
   "AT": {
    "continent": "europe",
@@ -99,11 +134,16 @@
    "countries": [
     "AU"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-AU-v1.bin",
-   "sha256": "c23ca768c47e61a583b3c2bca67748e9bd9bb465d79a9dd3875f9493e01b8656",
-   "size": 10683524,
-   "tag": "data-2026-11-10"
+   "sha256": "3f43a3058bd4a66c6e2411767f5cf23b7b20192c5cae483a5bbc862771cb76b2",
+   "size": 10758863,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-AU-v2.bin",
+    "sha256": "d11164c30217216d301a1abaf502e26ce0c431aec6543d546acf3dcf058a0783",
+    "size": 14783614
+   }
   },
   "AZ": {
    "continent": "asia",
@@ -121,22 +161,32 @@
    "countries": [
     "BA"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BA-v1.bin",
-   "sha256": "99edcaed8587bff0a156024e3e2c6f87c14155df4a4970abc7a78e0364174585",
-   "size": 324672,
-   "tag": "data-2026-12-07"
+   "sha256": "962e2b8ac0034b8350619f6aff442c3562f86ea5f4fe71acfa24bf01794792f6",
+   "size": 324824,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BA-v2.bin",
+    "sha256": "217b9805b9184ec70f1a3edef2c20d58a83ddcaa85bbe1c9febf91b16fecc88f",
+    "size": 759729
+   }
   },
   "BD": {
    "continent": "asia",
    "countries": [
     "BD"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BD-v1.bin",
-   "sha256": "dc9fad924cfff624fcc1bae467e80010c70732ec743bcc5ef2c4334e84ed6949",
-   "size": 185749,
-   "tag": "data-2026-12-07"
+   "sha256": "a407c5203903f4be43fa75794e0e9f3f48046879b952bda4827c79a1172ba94b",
+   "size": 185879,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BD-v2.bin",
+    "sha256": "96123a81f561a791192e6ec7e7783a1e0d9944f2b894092e54c542f5d776a026",
+    "size": 890414
+   }
   },
   "BE": {
    "continent": "europe",
@@ -154,110 +204,160 @@
    "countries": [
     "BF"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BF-v1.bin",
-   "sha256": "ea5da45ec9e48ea40b18d9ebc43b03137f744e2e15aec2d66bce5ccca570bcb6",
-   "size": 176014,
-   "tag": "data-2026-12-07"
+   "sha256": "84ba79400ad1d0f91cd45e78b86f415cfd2254652a786b0a80aef2249a1684bc",
+   "size": 176042,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BF-v2.bin",
+    "sha256": "e5920f15669d94a15d5e46f49482389bc7b5015e1bf6fddf9af124737ed1bdd4",
+    "size": 406533
+   }
   },
   "BG": {
    "continent": "europe",
    "countries": [
     "BG"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BG-v1.bin",
-   "sha256": "5585f4ef34de469d34325ab82b40becf17a53b5ff3a4a297453321ddaf041d78",
-   "size": 828884,
-   "tag": "data-2026-12-07"
+   "sha256": "0dd223eb4d52629a1f89fe4caf588f4dc6a8fd4b14aa5e62b92e546fb962a5d4",
+   "size": 829305,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BG-v2.bin",
+    "sha256": "0957dc146dd2e9c6c1432f3ac5b95dac0c1f748d892e1e231ca6662c53b42848",
+    "size": 1672901
+   }
   },
   "BI": {
    "continent": "africa",
    "countries": [
     "BI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BI-v1.bin",
-   "sha256": "dd40ecb39a60efce06e855ec47ce725405e43ba045a72a171056580e6a905326",
+   "sha256": "74c1620b68827085fb1691870b77841d9559e36f20490f43bd38b07739438a9b",
    "size": 1870,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BI-v2.bin",
+    "sha256": "81d3ad82da6599f7e65995d60ecf8a1033a61cd5c9699594ca13ff8ed88ed7a2",
+    "size": 153904
+   }
   },
   "BJ": {
    "continent": "africa",
    "countries": [
     "BJ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BJ-v1.bin",
-   "sha256": "6f7349dfcb0cb78c0cf8950d4322f8818e7919bfc3d6552e3a041d58cb0de856",
+   "sha256": "1f8881351d8d85c84f27604377c06c021dd808b7167ba5eeffb06e5fbae14eef",
    "size": 20655,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BJ-v2.bin",
+    "sha256": "c17fdfefb3237c393262b0193a968635f965a4445ad3a6904c71b91021486b45",
+    "size": 201876
+   }
   },
   "BO": {
    "continent": "south-america",
    "countries": [
     "BO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BO-v1.bin",
-   "sha256": "952df3ec043acb8a8cfb245d5694b00439003285d66acce6e59bcf593970e5ce",
-   "size": 2351570,
-   "tag": "data-2026-12-07"
+   "sha256": "7c2814d29dc13b80d684497cd543d0c620fae0477b259f3ca520e39150d2de53",
+   "size": 2369401,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BO-v2.bin",
+    "sha256": "588dd968ec7cf7d5a5fb2a7891f35f3615b0042228f0df791b3d4d0fd20c09be",
+    "size": 3036589
+   }
   },
   "BR": {
    "continent": "south-america",
    "countries": [
     "BR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BR-v1.bin",
-   "sha256": "e57deab41eeaeb874febffee95c4412a7545b45d847fe3fd62fd76f05b08c23e",
-   "size": 10634081,
-   "tag": "data-2026-12-07"
+   "sha256": "f1eb59dd5c45819f08cbdb1c43927667757648627256f6b5582438d7f2404604",
+   "size": 10670450,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BR-v2.bin",
+    "sha256": "22844c3fc7087654ee64ba298e74c5eb31b25e9ae4e5f39f8082320005b93318",
+    "size": 22919143
+   }
   },
   "BS": {
    "continent": "north-america",
    "countries": [
     "BS"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BS-v1.bin",
-   "sha256": "e6f86854b624eca87a625b4e2263fd996a194da167c854ac03d03a85b65eb6dd",
-   "size": 18602,
-   "tag": "data-2026-12-07"
+   "sha256": "d1ab974a1d81e416cb62039b313fb4166aa3e19c1ada2fbf8ed8a045f121a774",
+   "size": 18665,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BS-v2.bin",
+    "sha256": "60b5e948f8d099bfb1221c573b4fd3c83d765c78f88a1044f3447b7d9e9556e4",
+    "size": 22417
+   }
   },
   "BT": {
    "continent": "asia",
    "countries": [
     "BT"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BT-v1.bin",
-   "sha256": "2f61f65851cfb1edcf5502ed4e65bc975873e09d6ab66b46410f3a00e2263abb",
+   "sha256": "e55a04fa6c420f83bf654a6662b504076a356453e78724625223cab948db3a0e",
    "size": 33970,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BT-v2.bin",
+    "sha256": "4f8436f0719b59337f702a58c61c70c9ee06ddefd3b0bc9111bcf8afa6044cac",
+    "size": 142603
+   }
   },
   "BW": {
    "continent": "africa",
    "countries": [
     "BW"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-BW-v1.bin",
-   "sha256": "961cd132f8a843232d180279b8fe49c194bfdc0b249f3d40ddbc24907d472a65",
-   "size": 133959,
-   "tag": "data-2026-12-07"
+   "sha256": "866bd1d73bf86190ed49bc1720aac6e59d377a862a1467ef3fbeafb4850d6414",
+   "size": 133963,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BW-v2.bin",
+    "sha256": "56bb907c50d99a4f61c074b3bdae2380b7b888e6a67dd2e4322d080165026060",
+    "size": 253007
+   }
   },
   "BY": {
    "continent": "europe",
    "countries": [
     "BY"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-BY-v1.bin",
-   "sha256": "f25df55061e542a335d0d98d4dbe5164fc41a005824fc067e850ea9edb52e151",
-   "size": 1623241,
-   "tag": "data-2026-11-10"
+   "sha256": "e2cbb6739ce0b7a2f5dfff2cbc816c4b78722fa1986600f9fa42f2964ef1fff2",
+   "size": 1626503,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-BY-v2.bin",
+    "sha256": "35d0fb218474646c91dfdaab5a4dc0f4e9237b3f2f9ab85988f644daa235bc97",
+    "size": 3992324
+   }
   },
   "BZ": {
    "continent": "north-america",
@@ -286,11 +386,16 @@
    "countries": [
     "CD"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CD-v1.bin",
-   "sha256": "d9b256431646c535747b62503ce4eabb02b88bdfaec72686ab2b40852c804c67",
+   "sha256": "df1bee8391110fa0c33fce7b98588f66e0e38cada64b02601e81bd7bcfded65b",
    "size": 48639,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CD-v2.bin",
+    "sha256": "58c330418c74371ced68bde078339b2e0d856ba965e081232333c8326694e6eb",
+    "size": 1896931
+   }
   },
   "CF": {
    "continent": "africa",
@@ -308,33 +413,48 @@
    "countries": [
     "CG"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-CG-v1.bin",
-   "sha256": "ab6ac65aab32eeb6d156e4ca40c3e11dc5f1893385001b48668103581aac6102",
+   "sha256": "e130a2f12d06fa9b1cb094c7c50979a39c81d897233676306552a7577dca337d",
    "size": 10720,
-   "tag": "data-2026-11-10"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CG-v2.bin",
+    "sha256": "687bdfe77031a82a9998be43fda0530d992c24aacea0ce4793904fbd9b1944db",
+    "size": 191743
+   }
   },
   "CH": {
    "continent": "europe",
    "countries": [
     "CH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CH-v1.bin",
-   "sha256": "9cda72c705dd7ee8851e8705924e7958421eabee52d8d34f6647851dc0d583ba",
-   "size": 2822527,
-   "tag": "data-2026-12-07"
+   "sha256": "fdc2716fe67bd8a22ecd89aaca7d6ffe0912b8714bcb3d0b4f6fb1398ae58ded",
+   "size": 2823457,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CH-v2.bin",
+    "sha256": "9e4abc0a8e5e527498589708d2b4109999705bbc74ef3598cd97b9cd7e7db250",
+    "size": 3716001
+   }
   },
   "CI": {
    "continent": "africa",
    "countries": [
     "CI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CI-v1.bin",
-   "sha256": "09c1df0bc952a04df970543304ebe9448f6c545fc1b75ef7362ca1a0849b28db",
-   "size": 69507,
-   "tag": "data-2026-12-07"
+   "sha256": "391d457e11eaee055f718b2ac7a69556b2afbcf54f5faf7397b4f85cd54d8f8e",
+   "size": 69505,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CI-v2.bin",
+    "sha256": "926005b6e33bb1d2ce6187a6462e7ea2dddadba8235d74b47e5562f7cbbfb250",
+    "size": 300139
+   }
   },
   "CK": {
    "continent": "oceania",
@@ -352,22 +472,32 @@
    "countries": [
     "CL"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-CL-v1.bin",
-   "sha256": "926143674934a370dd9057b045e73612c0e5e792183fc767e54579f3d4025906",
-   "size": 2191340,
-   "tag": "data-2026-11-10"
+   "sha256": "ecdcb2f2eb668213605585d44536b543d9f4336e48890e71be4f9f9b282a91e5",
+   "size": 2206895,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CL-v2.bin",
+    "sha256": "d4ab7a2893f7c2853c4e61d2fc785773e3c4c48a019e0ecf4b2a574925ef07a8",
+    "size": 5548947
+   }
   },
   "CM": {
    "continent": "africa",
    "countries": [
     "CM"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CM-v1.bin",
-   "sha256": "dfb06449bb89ad50fd8a7c1c5722f1ad0a2ce150686d0bc36217aa53e5167cf0",
-   "size": 23349,
-   "tag": "data-2026-12-07"
+   "sha256": "c950293ecd1448a9d204c04b17f0894752f96a3f98b87e25d1002cecbf5b8dbb",
+   "size": 22894,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CM-v2.bin",
+    "sha256": "e570d79e4293873e471dc34435d0ee00d5c9544a64cb0e119b425d62293916c9",
+    "size": 812684
+   }
   },
   "CN": {
    "continent": "asia",
@@ -376,44 +506,64 @@
     "HK",
     "MO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CN-v1.bin",
-   "sha256": "4393e7e748001e0bc60dc9026d17e55c147603d9f86e31e5c365c8cd5e940c1c",
-   "size": 3783844,
-   "tag": "data-2026-12-07"
+   "sha256": "1bf94d96c9b5a0a1b70dfbf25eaacc2a8051c892c0262c39d18d6e38a5d5345e",
+   "size": 3806127,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CN-v2.bin",
+    "sha256": "91a78d2423d4b20bff6ad20402cbf29d29c700bd5d926eb244753b409810d361",
+    "size": 43917780
+   }
   },
   "CO": {
    "continent": "south-america",
    "countries": [
     "CO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CO-v1.bin",
-   "sha256": "33c999e7eeeb3d09a0c5c1c62147d4de948d6c3cd8a4a72036e63e0299d1911e",
-   "size": 1004795,
-   "tag": "data-2026-12-07"
+   "sha256": "a3fb36e38eaab301f0e71ccbed3e2658cd0d2352cdfa6942e9c8ff6369518fc6",
+   "size": 1006295,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CO-v2.bin",
+    "sha256": "995aba56df06961399b3fe3b9e2e034d16822dc6b4e65b488b578cee635b03f9",
+    "size": 2016944
+   }
   },
   "CR": {
    "continent": "north-america",
    "countries": [
     "CR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CR-v1.bin",
-   "sha256": "88292775e8cf39057407cf4c55f7a6e289d666c5182229405d1783d7aa46f651",
-   "size": 328672,
-   "tag": "data-2026-12-07"
+   "sha256": "c86059b0a41e96dfb5c3404eaa609fdf2c00234bc8e2bea8bd7368d131177c83",
+   "size": 328666,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CR-v2.bin",
+    "sha256": "036def86aaa32c4f54390cfbce99aa89bc43ea2b2402134121513ebe93e05caf",
+    "size": 493718
+   }
   },
   "CU": {
    "continent": "north-america",
    "countries": [
     "CU"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CU-v1.bin",
-   "sha256": "58e3ad9c08448838d563be499ab56fc71258d1f65b4d1a102dce2439d085caed",
-   "size": 518939,
-   "tag": "data-2026-12-07"
+   "sha256": "398c9c076027a6e14a634963c548000d727f418bb533781a0ccb6592cbbda9c2",
+   "size": 518993,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CU-v2.bin",
+    "sha256": "9d1b9b215cb1a244d697c85d6db85fef244a6a7087d08d21a957b97ee9fd7834",
+    "size": 722480
+   }
   },
   "CV": {
    "continent": "africa",
@@ -431,33 +581,48 @@
    "countries": [
     "CY"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-CY-v1.bin",
-   "sha256": "b55c520809befa7a7ab3f078ec2c8758e79cb33254458eeae9c47c553bc7350a",
-   "size": 243506,
-   "tag": "data-2026-12-07"
+   "sha256": "af235e8f0c1b2dfc621f077690b8c2e69f236be96c3918aeaac16a9fbdc08576",
+   "size": 243834,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CY-v2.bin",
+    "sha256": "f6f181caf758771af3f28efa9fe1b05fe59f4e2b8d632f979383bd27b7cd495b",
+    "size": 430023
+   }
   },
   "CZ": {
    "continent": "europe",
    "countries": [
     "CZ"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-CZ-v1.bin",
-   "sha256": "58205f036f541360464d93610ee9dd6e3b5cebe64923ae969fca625a95a6d88e",
-   "size": 2578929,
-   "tag": "data-2026-11-10"
+   "sha256": "540152d88a846eed3852b62ea9fc4d342644628461370c0d149ed830fbb4a505",
+   "size": 2594124,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-CZ-v2.bin",
+    "sha256": "6f42d100dd6ec58bbb2e8b7d8b85ebe71999bb3e67228fff1603b815e93a957d",
+    "size": 4716106
+   }
   },
   "DE": {
    "continent": "europe",
    "countries": [
     "DE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-DE-v1.bin",
-   "sha256": "bc8d2bbb210f6b3401050d49d070ff38817903c4b217df1e4b6e43dc32d6b99d",
-   "size": 30251771,
-   "tag": "data-2026-12-07"
+   "sha256": "16b16ab9795f6daef7979f55d805f90bce98c586346316b4cf65d0efd67cd090",
+   "size": 30299004,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-DE-v2.bin",
+    "sha256": "96c59a1e2dae5730bcef50caa12a86d7825b37ac29293bfacc020be7a2f86063",
+    "size": 43494825
+   }
   },
   "DJ": {
    "continent": "africa",
@@ -475,11 +640,16 @@
    "countries": [
     "DK"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-DK-v1.bin",
-   "sha256": "4834d1c8eb0676f761f7fb59599c1cfba07fb67f34843c0ea1c5e449265a107d",
-   "size": 2333046,
-   "tag": "data-2026-11-10"
+   "sha256": "397423d0af15fc7be9cf83637fbd6875037e4180649d6b9eab05c6cdb8c7e97e",
+   "size": 2344125,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-DK-v2.bin",
+    "sha256": "b77f084294208701f8e285c2af65c460e817e0ef0cd6178774fd6663c56da659",
+    "size": 2963681
+   }
   },
   "DO": {
    "continent": "north-america",
@@ -487,55 +657,80 @@
     "DO",
     "HT"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-DO-v1.bin",
-   "sha256": "48ee704337f5431fbb07a3c43556f668da2d694fc84d503ee5e30adbf4eca4a7",
-   "size": 91258,
-   "tag": "data-2026-11-10"
+   "sha256": "7022b0492829877e73ec0de64f1ac9cad8d450f0886988ac658c53f88e32fad8",
+   "size": 91361,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-DO-v2.bin",
+    "sha256": "3e4ba2df24ac18b9c13d192b44a7cba52d32b80274ec676f389f6989257bc01b",
+    "size": 440173
+   }
   },
   "DZ": {
    "continent": "africa",
    "countries": [
     "DZ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-DZ-v1.bin",
-   "sha256": "34f36066d7386cd8d5f6186eb15afce3c483dab680ac3e5cb0b59cfdd2f26541",
-   "size": 1186665,
-   "tag": "data-2026-12-07"
+   "sha256": "297feb1f763a950ff18345ad49e3ee04d0ead50985d94c4d1926d0b5e92c0369",
+   "size": 1186950,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-DZ-v2.bin",
+    "sha256": "455ae8d7e9b9fe2750bbe04441852986623f1624d1ec6c2a7d248c7d8fbe24dc",
+    "size": 2716857
+   }
   },
   "EC": {
    "continent": "south-america",
    "countries": [
     "EC"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-EC-v1.bin",
-   "sha256": "17ee8e0302704a95ca101d63aaeac820a2c68edc26d78e4c4994ba5abf777485",
-   "size": 627587,
-   "tag": "data-2026-12-07"
+   "sha256": "9db86a0df1620d84a74b63a2735d50744fdb5e40780f4b552fb98735c754c213",
+   "size": 627637,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-EC-v2.bin",
+    "sha256": "d9c131964efc0e27def41d5d1f24157c96f4338b8c566705b4216fba7ac165e6",
+    "size": 1075273
+   }
   },
   "EE": {
    "continent": "europe",
    "countries": [
     "EE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-EE-v1.bin",
-   "sha256": "5a638941152e542f2809c3c63fbbade25921799ce317485b650210b59684d0f1",
-   "size": 563355,
-   "tag": "data-2026-12-07"
+   "sha256": "fd07591578673a06fedb3e04955d8995029884b18a2427affcc0f32fa3530794",
+   "size": 564131,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-EE-v2.bin",
+    "sha256": "a82329eaeedc058f589d7dd9d1c59dbf68e70d929393f2a19a698176c89eb7ec",
+    "size": 1132882
+   }
   },
   "EG": {
    "continent": "africa",
    "countries": [
     "EG"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-EG-v1.bin",
-   "sha256": "26c847d7ff3f28b9f729f3156011b8d03a96624d4e28664d4787038b32723800",
-   "size": 224297,
-   "tag": "data-2026-12-07"
+   "sha256": "bf23b3cc5b2234e7041791cc55ab4902ef30e4414a9e3f8f5dfde7c435ae278d",
+   "size": 224826,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-EG-v2.bin",
+    "sha256": "911b45cf847c4c0557493f38a176810101538e1899e8f2db078599151d4bdf2e",
+    "size": 560666
+   }
   },
   "ER": {
    "continent": "africa",
@@ -564,33 +759,48 @@
    "countries": [
     "ET"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-ET-v1.bin",
-   "sha256": "5c03d70c50ff93795026062cc39351b9ee2869bb0aa024aef568afc4cc46b4bc",
-   "size": 225532,
-   "tag": "data-2026-12-07"
+   "sha256": "032d113c8c226dabdcdd5b35331baff2dd6bb512f67f0134f4f77666a2162258",
+   "size": 225541,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-ET-v2.bin",
+    "sha256": "f1be9bfbd7db0f8ff97eee77df38c2386d72c9e2af5372c7be0d450c61972881",
+    "size": 700354
+   }
   },
   "FI": {
    "continent": "europe",
    "countries": [
     "FI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-FI-v1.bin",
-   "sha256": "bd3bce86e5ca8f2a81a36900ab42aa3b3ff63b6c823f93f097cdc06c9f77dd89",
-   "size": 3797325,
-   "tag": "data-2026-12-07"
+   "sha256": "702e87dcc31931b2c814541f349f1ae6df2b88d858aa25252dc271bd538f0766",
+   "size": 3801526,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-FI-v2.bin",
+    "sha256": "42105aab84475a787ea9381059b02e7c610c36ce646ee34eb08a34b5011a1f8e",
+    "size": 5313178
+   }
   },
   "FJ": {
    "continent": "oceania",
    "countries": [
     "FJ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-FJ-v1.bin",
-   "sha256": "655fc4a1127f8e38d1c846af70efab4c89db1c17d604cb45696b637e0218887b",
+   "sha256": "3e80c61852deef3940878630aa23284b1fb7ab3aa293f39a7615d3f1249c2df0",
    "size": 34947,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-FJ-v2.bin",
+    "sha256": "46e7e1b636d3229bce570eb40da7ea23a79a94cc95c20bf18e0cd3a51e78daab",
+    "size": 40082
+   }
   },
   "FM": {
    "continent": "oceania",
@@ -608,11 +818,16 @@
    "countries": [
     "FO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-FO-v1.bin",
-   "sha256": "31497b51bcb6cbeacf790a4adf240caa15a0a541de61d94b536ec29748b916cf",
-   "size": 29910,
-   "tag": "data-2026-12-07"
+   "sha256": "e9ceb7516ecc501d9351633b4c945e3392fe3d3b5a351325f00492273a949cc6",
+   "size": 29902,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-FO-v2.bin",
+    "sha256": "27835308eb207436a7cc23e9de7f5c6be2e936c6fc9ed87600948d76efb83278",
+    "size": 47778
+   }
   },
   "FR": {
    "continent": "europe",
@@ -641,33 +856,48 @@
    "countries": [
     "GB"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GB-v1.bin",
-   "sha256": "69cdb18506a96f55cca4d2747b8da5842618de8d6b291f43c22d9ef9ba3d33d8",
-   "size": 15827749,
-   "tag": "data-2026-12-07"
+   "sha256": "2d529728edb73b68709b47312b2d08b283099a71735fe2778e0b125a945ca097",
+   "size": 15859978,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GB-v2.bin",
+    "sha256": "e26d78dade291a29ee991b1a64772b72c8bd9ac7156641f244a3fe1bb36fa7e0",
+    "size": 21845024
+   }
   },
   "GE": {
    "continent": "europe",
    "countries": [
     "GE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GE-v1.bin",
-   "sha256": "5bb228d10fb869f3acce5b773e1ef21a32e9e6d5e0132f3361d28ff7530c3337",
-   "size": 295467,
-   "tag": "data-2026-12-07"
+   "sha256": "8fae885840dd5c80471e4c4ecb6c3ba152cc8fbf3953a359fff095f941021c6b",
+   "size": 296814,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GE-v2.bin",
+    "sha256": "cb5c852235189c417ffec4aa2ac2a3816a52148296ad0c0df4efc0d5f42b4691",
+    "size": 590341
+   }
   },
   "GF": {
    "continent": "south-america",
    "countries": [
     "GF"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GF-v1.bin",
-   "sha256": "63dfb4f032d7c23517122754b33c718722921777fedfdad6bf77c1fca85ae525",
-   "size": 54128,
-   "tag": "data-2026-12-07"
+   "sha256": "8ea082baf0b9a34ff45cf96a124cfa1cea7f7c1fc948aee102f8a8d6fd7a506d",
+   "size": 54153,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GF-v2.bin",
+    "sha256": "e4fe8c9d2b5776ddb62c1b77c74d63f4d2903951be66d74114882817e4c50bc9",
+    "size": 72238
+   }
   },
   "GG": {
    "continent": "europe",
@@ -675,110 +905,160 @@
     "GG",
     "JE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GG-v1.bin",
-   "sha256": "4d3c8315dbd23de05bebd8da4f19fb5380dd3a2aacef5a3d3fb2cd05f07986f9",
+   "sha256": "30df1d6668b8c9dc513914fc9029b84f3b389031cfd74e14c16f76c3f9015980",
    "size": 58834,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GG-v2.bin",
+    "sha256": "0e0b86a4f5b6d5c3084330fcf4cafe0e58eef92a2ec7ab0100f22811cf64b5c8",
+    "size": 87077
+   }
   },
   "GH": {
    "continent": "africa",
    "countries": [
     "GH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GH-v1.bin",
-   "sha256": "18bfd537d5974aa8da134ec2196e2df8cee36b16d892dc7e81f191d9699e6e66",
-   "size": 186738,
-   "tag": "data-2026-12-07"
+   "sha256": "796f0338fb2712b163d508552a0cc9c65beb32015e1a3fcfc0326a5b5990434d",
+   "size": 182343,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GH-v2.bin",
+    "sha256": "07402c7fb75847d55a33a5aa9b5c5a84630eaf9702f102216fd65d75e476f829",
+    "size": 592724
+   }
   },
   "GL": {
    "continent": "north-america",
    "countries": [
     "GL"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GL-v1.bin",
-   "sha256": "1d4be3915a44d0630b87a776e5efb15c3960af1c455b4f7deff6d93b75b0277d",
+   "sha256": "497975ddca258d81887e85754722d1d25f31278a2b2b19305978e9761eff498a",
    "size": 2912,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GL-v2.bin",
+    "sha256": "ab3290b558fcffcc448d637ac1bbb8c75a4659b6b65f257bacb77a7705efeeb2",
+    "size": 3853
+   }
   },
   "GN": {
    "continent": "africa",
    "countries": [
     "GN"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GN-v1.bin",
-   "sha256": "e7280c37e9b93c3f3fe98b3b3310211649b38378dbd76417b5cebf4e9063d2ad",
-   "size": 49232,
-   "tag": "data-2026-12-07"
+   "sha256": "bfd1e81fafdb694d9a48427f2a1860d7cbc0004504e6208169f6986f4e3ea2e5",
+   "size": 49231,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GN-v2.bin",
+    "sha256": "3bd7082f2f0ff7b2440510e5b2ff4054fee9ce550aecb698882d6ddcb9c6cc25",
+    "size": 215970
+   }
   },
   "GP": {
    "continent": "north-america",
    "countries": [
     "GP"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GP-v1.bin",
-   "sha256": "de0fd7a981b2b814a68514b6cab292b5064bd7d43b18fdbb3de138bd51c55ff2",
-   "size": 58192,
-   "tag": "data-2026-12-07"
+   "sha256": "8504b8dab49596fb4395b8f0150aec3dd2ac6529ba5c09cac89b95addfdecfd5",
+   "size": 58194,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GP-v2.bin",
+    "sha256": "8237709976cf6c0e201c094ae9af42dcc263e78a925261a214e6b0631f0fe2eb",
+    "size": 100228
+   }
   },
   "GQ": {
    "continent": "africa",
    "countries": [
     "GQ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GQ-v1.bin",
-   "sha256": "2fd1c18e185e99e52cf04c8113b6d0fc1cdd198d62f989edc8a6126276e0f555",
+   "sha256": "56feaba42478db77bab7c870983e92a8c7af4f47c62b94bb84d17fed7f6e47fe",
    "size": 2096,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GQ-v2.bin",
+    "sha256": "295ae8169f8965adfca3672dbd2b089fa3803bd86090b695a373c8ab946859d5",
+    "size": 21388
+   }
   },
   "GR": {
    "continent": "europe",
    "countries": [
     "GR"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-GR-v1.bin",
-   "sha256": "529f225f7574116c903dd9b4d0e72b334d1a71e6f6e2a0c058f4385a4dc50705",
-   "size": 1828338,
-   "tag": "data-2026-11-10"
+   "sha256": "d5ca7c5342effe274377ea302bb9a89e4e2f2b97b5371de054421289f3217f1b",
+   "size": 1830400,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GR-v2.bin",
+    "sha256": "526081e37aaa00a29f356d3007bc82661fe05a54ec6648f32a3b3d894ca89e72",
+    "size": 2519901
+   }
   },
   "GT": {
    "continent": "north-america",
    "countries": [
     "GT"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GT-v1.bin",
-   "sha256": "dde8ffddec23a6983fa11339c74097fc503730e7b5864a35a2f72307fbc4be73",
-   "size": 158007,
-   "tag": "data-2026-12-07"
+   "sha256": "75ac4a1ed663014e86f17b3b8650c62357710f8f0ab62f2eb4c7100a5fd4a8df",
+   "size": 158022,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GT-v2.bin",
+    "sha256": "efdeb7c00c474bd06251a5bd0218381d7256f9b9e293a27794ae754c7b1f57d5",
+    "size": 591241
+   }
   },
   "GW": {
    "continent": "africa",
    "countries": [
     "GW"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GW-v1.bin",
-   "sha256": "cb9249360c21cd239925b149e7c3e47c35e2764169224172a6792c5cd0bf7f8b",
+   "sha256": "c841ba97c629f3dad17ce2fffa51830bcf94cff823f56a6830d9881477c7ccad",
    "size": 11282,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GW-v2.bin",
+    "sha256": "fc1953e07db32dd3904b64441ed4877a34500cb7bcd5728a3748c86810bbe5b7",
+    "size": 41772
+   }
   },
   "GY": {
    "continent": "south-america",
    "countries": [
     "GY"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-GY-v1.bin",
-   "sha256": "718c8a3a5262acd6c94c01b5dead47256fb9825b2992014eb870bb973161853d",
+   "sha256": "0cb848fcafe0172d0f8460505a85d8520e7388a6886f5007cb5c25cfeacaf9de",
    "size": 11658,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-GY-v2.bin",
+    "sha256": "0c0d9e2b4fb9823ac92f3cbe7f7c26a0f7e8c0799ea0f790f014dd59c80f2101",
+    "size": 20922
+   }
   },
   "HN": {
    "continent": "north-america",
@@ -796,44 +1076,64 @@
    "countries": [
     "HR"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-HR-v1.bin",
-   "sha256": "4b6f6635cce2ad2785231e38e022e1143dca3953e45e934297a5332f19b27910",
-   "size": 963401,
-   "tag": "data-2026-11-10"
+   "sha256": "314e0211b9aee9a66fff7e2d8c65574fb8f85706a7bc6eadd4602551a3abca23",
+   "size": 1012612,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-HR-v2.bin",
+    "sha256": "f21d8a771821e7ee6a7ce8bf112904a215869da40a4e97b88547d7138abe4819",
+    "size": 1971602
+   }
   },
   "HU": {
    "continent": "europe",
    "countries": [
     "HU"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-HU-v1.bin",
-   "sha256": "9daea61726c84d2e992786560ea083d1c46ff6695aecf0668c4486c9b5a23369",
-   "size": 1744692,
-   "tag": "data-2026-12-07"
+   "sha256": "a6e49c66b4f947437ba5d7cf83f72d7a23b19b1134d476cc13d3e054ad01bda3",
+   "size": 1759790,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-HU-v2.bin",
+    "sha256": "c9de0d8ff638de42f479fded977af3e606133e3af83a6796d1fdc37c612055f3",
+    "size": 2973460
+   }
   },
   "ID": {
    "continent": "asia",
    "countries": [
     "ID"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-ID-v1.bin",
-   "sha256": "730605464be4e33f7ad2f1bf1603f414e965546fbc1831dfb97d6a8ec455c7ea",
-   "size": 651903,
-   "tag": "data-2026-12-07"
+   "sha256": "3b2a74348d234cb167262406c864ab86a953d6bbf4015dde01050b51d12d4335",
+   "size": 649359,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-ID-v2.bin",
+    "sha256": "85e0990ef8aebfda6a422250019dd8efb686383230f4f5ab143c50a00a85f0b9",
+    "size": 2450751
+   }
   },
   "IE": {
    "continent": "europe",
    "countries": [
     "IE"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-IE-v1.bin",
-   "sha256": "59092ef30bdaeac46bce8b33269428446c6862570ab51f80f15f6b52e30b0b3d",
-   "size": 3275340,
-   "tag": "data-2026-11-10"
+   "sha256": "8b3ada4ce6a683788cd1a52a25db3a52aaa719ce7d682dd092b5a4d7c8f6b68f",
+   "size": 3281685,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-IE-v2.bin",
+    "sha256": "e2a5c59e962fedc016487c286cef8a0a62cf9e048ee9fce0af7de81a5a9a1c96",
+    "size": 5033955
+   }
   },
   "IL": {
    "continent": "asia",
@@ -841,11 +1141,16 @@
     "IL",
     "PS"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-IL-v1.bin",
-   "sha256": "93ba1f3e0d65ff1f145384a24742c48f8b44ebcc2c521cc08325279155bc626b",
-   "size": 506615,
-   "tag": "data-2026-12-07"
+   "sha256": "069fc5f842345d6db6c6c305a243f97f63f96374f9479fdbabcc9a63adc266e8",
+   "size": 507101,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-IL-v2.bin",
+    "sha256": "69f8b4dd78c659d199427fa58197b60213f611a527d65b70502b6b9e4b1391d3",
+    "size": 836303
+   }
   },
   "IM": {
    "continent": "europe",
@@ -863,44 +1168,64 @@
    "countries": [
     "IN"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-IN-v1.bin",
-   "sha256": "f54d79b3b0cc1ea9ac8bc73c9c020116c75c95f00cb99f987e6aee0ebf20de88",
-   "size": 2776728,
-   "tag": "data-2026-12-07"
+   "sha256": "fbc3373bf3ddc2edded96d697f7aeeb5b97aad2887a4ce38726bc21aeeaa85f3",
+   "size": 2779508,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-IN-v2.bin",
+    "sha256": "a6c512505c11bee0c57b3c3db17999859ea58a5b99b09cdaabdaeb47a7cafda6",
+    "size": 17675159
+   }
   },
   "IQ": {
    "continent": "asia",
    "countries": [
     "IQ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-IQ-v1.bin",
-   "sha256": "dd87192d8ab882f8cea261be38b4a7503ae0c8d5b386a4474488bc1c0c9a6f3a",
-   "size": 397203,
-   "tag": "data-2026-12-07"
+   "sha256": "8c118616784a1f4ee4f12e6d4d0380f1b55bada78a7ec5334c32e056783eed3d",
+   "size": 397977,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-IQ-v2.bin",
+    "sha256": "cb1b00eb896a357f39223f503101ea661b3e98275b7ac941e4ce18023a4c8e92",
+    "size": 819365
+   }
   },
   "IR": {
    "continent": "asia",
    "countries": [
     "IR"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-IR-v1.bin",
-   "sha256": "f7fa38c2742fa47c27c598d27d35f8e715a178082382e725d0d3a28bb0bf3b1c",
-   "size": 5921132,
-   "tag": "data-2026-11-10"
+   "sha256": "c3e558a2c54f7e48402ff4f4e7d3ffb33db3b31bb45d409b9191cc4de501b651",
+   "size": 5925163,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-IR-v2.bin",
+    "sha256": "0f952e614eb83660140889faae5cab2c34d1d07510f3eac2f0218d9389d24801",
+    "size": 9361749
+   }
   },
   "IS": {
    "continent": "europe",
    "countries": [
     "IS"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-IS-v1.bin",
-   "sha256": "baecd2928facbc5919f2b6923e8bcd5eff7753948bfc450725cd36a146cb3b9d",
-   "size": 520430,
-   "tag": "data-2026-12-07"
+   "sha256": "bae20539c1048c507fc8917ddc9526cd00017cc590c06a622536a9e252d35865",
+   "size": 522763,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-IS-v2.bin",
+    "sha256": "ca5a636a413e70d1df816229621fec3d30ffb858a7048aa8fc264a2aaa38307a",
+    "size": 904295
+   }
   },
   "IT": {
    "continent": "europe",
@@ -920,11 +1245,16 @@
    "countries": [
     "JM"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-JM-v1.bin",
-   "sha256": "93dba31ac39955f6fd817e816abd84abac066eca7482f75ddbe619c1fa5a85f6",
-   "size": 122741,
-   "tag": "data-2026-12-07"
+   "sha256": "edab7dcda553703c281c97e17c689aac75353ee5fc4512c7be4db783d9c4814f",
+   "size": 123521,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-JM-v2.bin",
+    "sha256": "b698eeb7c77201c7b045b032de4aa9d3c42249d9bfc60b1d280cc7a1f02d5575",
+    "size": 160532
+   }
   },
   "JO": {
    "continent": "asia",
@@ -942,22 +1272,32 @@
    "countries": [
     "JP"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-JP-v1.bin",
-   "sha256": "55b1b0d1f9c6da0edd7b2ab750bf7268dab397493626f5e0488f64c44164459f",
-   "size": 4250030,
-   "tag": "data-2026-11-10"
+   "sha256": "b875c6a26dea1e0128e3c1153404b36a89a30c7bee578dd1e415132c1729037a",
+   "size": 4295012,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-JP-v2.bin",
+    "sha256": "19e85eb34d111f0484c1994be708d12f6617707b4a4fb9db134e6b551b589c0e",
+    "size": 13171931
+   }
   },
   "KE": {
    "continent": "africa",
    "countries": [
     "KE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-KE-v1.bin",
-   "sha256": "cc257eebc02d0e8d4af14c8b7b1192fce0047d91e7569ebb639e789c936f7a8c",
-   "size": 187789,
-   "tag": "data-2026-12-07"
+   "sha256": "b7711031a698404d3282df0ce8f06240f52906c6ee6273ae5f347ead095b1c5c",
+   "size": 187766,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-KE-v2.bin",
+    "sha256": "e1b8ded1483e36ab3973588deee31eec0267532182da004a08e737beec24dfa0",
+    "size": 1068211
+   }
   },
   "KG": {
    "continent": "asia",
@@ -975,33 +1315,48 @@
    "countries": [
     "KH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-KH-v1.bin",
-   "sha256": "e27ec64a5869f2d98f32a6cf9a1296741aa5618d76c16130d2e8a4f1a6c71d1b",
-   "size": 42791,
-   "tag": "data-2026-12-07"
+   "sha256": "c8f4657fd31750cf0185f950b3135b53f3356ed2d7609eaf1271f237e9655661",
+   "size": 44301,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-KH-v2.bin",
+    "sha256": "5f3f8f8abe17e08db2bda17a7e07068ec06a12121c1cc4ed996b5a626b21b8f9",
+    "size": 347963
+   }
   },
   "KI": {
    "continent": "oceania",
    "countries": [
     "KI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-KI-v1.bin",
-   "sha256": "bd6c6959d4163b1186ea4ffe95a5982db614f020c501256eb9779f42b1ea0901",
-   "size": 6302,
-   "tag": "data-2026-12-07"
+   "sha256": "86443020d9e0301b6b4124fd9ae92e696871596cb674d07552a28c8d8fe95002",
+   "size": 6673,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-KI-v2.bin",
+    "sha256": "74bf54c7b5edc2e92fd225fb91ecfd5367967e0f4b65a2b6e79e3cbdd0165c43",
+    "size": 7051
+   }
   },
   "KM": {
    "continent": "africa",
    "countries": [
     "KM"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-KM-v1.bin",
-   "sha256": "5031bd46a6c2ec6e2f042cf9126d8dc7fc4fa8597adf6eab180ec0a0b5e1b8ee",
+   "sha256": "f76cf05aa1df4ef845ad3cbe3560dc87d3a6957d7549b86ad4931ca2ece1c8bb",
    "size": 3045,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-KM-v2.bin",
+    "sha256": "e3bbeebb1de4b8b1537b663b9baa12623b1e991f9b7f02686c498e9ea180c782",
+    "size": 22117
+   }
   },
   "KP": {
    "continent": "asia",
@@ -1019,22 +1374,32 @@
    "countries": [
     "KR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-KR-v1.bin",
-   "sha256": "39c0fde63e69247fb88a9610380d871d9be0015783b3ab11bcbba4aefe8d53dc",
-   "size": 1180564,
-   "tag": "data-2026-12-07"
+   "sha256": "76995badc21f700d6a67ec36867b355476dbdba801b221355b41ae2da64b55cd",
+   "size": 1182454,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-KR-v2.bin",
+    "sha256": "9a3f3fcfb143eb5f2d0ba6f974f7f915c01d97dbd4b1f6cb29c5ac031e193721",
+    "size": 2862591
+   }
   },
   "KZ": {
    "continent": "asia",
    "countries": [
     "KZ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-KZ-v1.bin",
-   "sha256": "862e0ed85af5b064981af753aca8bec73ba8142c81348e179ebf61a8d90d34c4",
-   "size": 478163,
-   "tag": "data-2026-12-07"
+   "sha256": "5225fcaf2df1f2b990039a59515dc8abd7e455730ba162817497aa9aaf06b402",
+   "size": 480976,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-KZ-v2.bin",
+    "sha256": "d8e788fc9dde5a1add811e565944fa3a83e55ce6b39e444f0adbc6e93bb0c867",
+    "size": 2230374
+   }
   },
   "LA": {
    "continent": "asia",
@@ -1052,121 +1417,176 @@
    "countries": [
     "LB"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-LB-v1.bin",
-   "sha256": "fb3ca730cf6bab69cbab437839a0ed2f2e84d8a9e663e2c5adc9aead2b6183fc",
-   "size": 34530,
-   "tag": "data-2026-11-10"
+   "sha256": "a81462cf1f97f86e4f93a0abfca509a48c603f8467ade2b43d01ffd8cb1f3c93",
+   "size": 34590,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LB-v2.bin",
+    "sha256": "6589e68b76554690ccae1a58cda31c8234a5e1302156d565d7b4914247843849",
+    "size": 88483
+   }
   },
   "LI": {
    "continent": "europe",
    "countries": [
     "LI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LI-v1.bin",
-   "sha256": "43225fa4f6c144c6caccd5ace107f4615a1b654030b3ec5bb951a3e5513b0c3c",
+   "sha256": "5cec93fb04b013895b23a9e269c8ed3c146d442973692e33cfbeb5d2c20d4956",
    "size": 24727,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LI-v2.bin",
+    "sha256": "5380ed19ca1e26a1e63d96f04a972f43d76a44a4ce60d4e7b45b5d084db2bc57",
+    "size": 32567
+   }
   },
   "LK": {
    "continent": "asia",
    "countries": [
     "LK"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LK-v1.bin",
-   "sha256": "77f6cdb063890cc379e021ba17e8d3f8ce5a240145f8c1c9892ad0ddcd17a214",
-   "size": 3115159,
-   "tag": "data-2026-12-07"
+   "sha256": "8208478c2beb8e581e72611281be35d2d771eecf063888cafd494c159ad7f57f",
+   "size": 3117304,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LK-v2.bin",
+    "sha256": "7f5504cfb96548bb5eab86aa1dda61fa34cefd948224415bafea1987b8b5fe4a",
+    "size": 3457704
+   }
   },
   "LR": {
    "continent": "africa",
    "countries": [
     "LR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LR-v1.bin",
-   "sha256": "18334a026b61d977950b91a3aae85c0ed9a723ee6e2cef31d8d0e7e64c469a0f",
+   "sha256": "4bad4b397fcd6d3f0aae46bcd15367401b8004988395ed09008e8c95b8669110",
    "size": 6712,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LR-v2.bin",
+    "sha256": "28de28933743287835b3afd495b9259d4d9950b134ee862862b75dbacedab926",
+    "size": 31382
+   }
   },
   "LS": {
    "continent": "africa",
    "countries": [
     "LS"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LS-v1.bin",
-   "sha256": "992472deb1c0b0f727766b857e6e86eb8ff1001203ec7f0fed99bf1b885b5841",
-   "size": 39327,
-   "tag": "data-2026-12-07"
+   "sha256": "25b4184c4d563af71b1e748bba1a91039782d8d866db9f37f8e54edf6bc8da2f",
+   "size": 45974,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LS-v2.bin",
+    "sha256": "a56ac51f123e22d2c15b1220d17edf52b0c56489876a2ee9b6b2432e9a137e5d",
+    "size": 326736
+   }
   },
   "LT": {
    "continent": "europe",
    "countries": [
     "LT"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LT-v1.bin",
-   "sha256": "fbfd1c7873a2c7732bbd75db1056ebaf73e601547a32e5bfbdb1e0c756a79930",
-   "size": 926355,
-   "tag": "data-2026-12-07"
+   "sha256": "21c1f1d405c1fbe42a35aa78efff1d79b1c3ef683ee7089167cb86558f25f427",
+   "size": 933499,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LT-v2.bin",
+    "sha256": "15021abd772a219c51ea1bc26385bc4196848786272594d7ee01a68e7b6268c9",
+    "size": 1551609
+   }
   },
   "LU": {
    "continent": "europe",
    "countries": [
     "LU"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-LU-v1.bin",
-   "sha256": "58d70894f72dc7e0e2c6f5269e1e2788a72fbffce848b151f6565cf34f264f36",
-   "size": 431397,
-   "tag": "data-2026-11-10"
+   "sha256": "e9fb2b48fa1cba91093529bee4685067696e7471e463d492084b22683e3d2a92",
+   "size": 433626,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LU-v2.bin",
+    "sha256": "bb15dfad959637f32a552ace477cee9f2de01ff2368d507a4587cd65e7306e9e",
+    "size": 565985
+   }
   },
   "LV": {
    "continent": "europe",
    "countries": [
     "LV"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LV-v1.bin",
-   "sha256": "7fe9749b491b5b5651a70456cc9da07e0d9955ed8634b32973cba70ad5eb8267",
-   "size": 559158,
-   "tag": "data-2026-12-07"
+   "sha256": "1bc54cc7d347777776293075e07528a16f0950884f15bd59645c57f427a18e6a",
+   "size": 559559,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LV-v2.bin",
+    "sha256": "8558df60b12fed55ab24bb86a325aa935b6fd8182b9457f6873d1c812fbf5d2d",
+    "size": 1363063
+   }
   },
   "LY": {
    "continent": "africa",
    "countries": [
     "LY"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-LY-v1.bin",
-   "sha256": "3ae93416da439141c67b17182bf9424026e10098db12035b0fbd410c03f3f983",
-   "size": 219868,
-   "tag": "data-2026-12-07"
+   "sha256": "c5dba4e1e7ebd014fba9111df484f365425c40a8032b37654a8d03c633e6a447",
+   "size": 219967,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-LY-v2.bin",
+    "sha256": "277706205d1e1df4aafa495bf6e87f1528ea7d498b9e14c40dae2bfbcc88318b",
+    "size": 376163
+   }
   },
   "MA": {
    "continent": "africa",
    "countries": [
     "MA"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MA-v1.bin",
-   "sha256": "171bea52e0dd7ad441a18e3f69ea2b9ec557a06f128a1c4ec2209f3e27dd556e",
-   "size": 1249487,
-   "tag": "data-2026-12-07"
+   "sha256": "7c0f1023e18cc50d1ca20a50844a7603b36f8c1befe07ee82488ad7fe26ac085",
+   "size": 1250194,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MA-v2.bin",
+    "sha256": "6af65970ba05824568d325603400b1142f0174195f63d38f68b164f462761637",
+    "size": 2447033
+   }
   },
   "MC": {
    "continent": "europe",
    "countries": [
     "MC"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MC-v1.bin",
-   "sha256": "3c3700c57db254a69669798a0b9e62131963ef540a4fffefd113a0e414c22be2",
-   "size": 4687,
-   "tag": "data-2026-12-07"
+   "sha256": "7f2117fd549e3bc1122e55675c890a357b8d3e497e9b46c811d5dd0623e75243",
+   "size": 4693,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MC-v2.bin",
+    "sha256": "1bcb61c93073c8bc0e967997d21a00503ad31e9dcc2580315660c281bbdc0cc7",
+    "size": 5937
+   }
   },
   "MD": {
    "continent": "europe",
@@ -1184,11 +1604,16 @@
    "countries": [
     "ME"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-ME-v1.bin",
-   "sha256": "0b7687bc5072fc012743ab00ffd8a1aed423ba9a110b831ecd58d11293cc8957",
-   "size": 139726,
-   "tag": "data-2026-11-10"
+   "sha256": "72487dd177ebc7e1394f3aeef230be96622c43a77cb9069abd247ffba46db0fb",
+   "size": 139918,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-ME-v2.bin",
+    "sha256": "4d3b6b46c3d7699cf8a54edb0f632f40fba805dd249e40f8ec094a6484815457",
+    "size": 205936
+   }
   },
   "MG": {
    "continent": "africa",
@@ -1206,88 +1631,128 @@
    "countries": [
     "MH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MH-v1.bin",
-   "sha256": "80e884c029ed167c7f3dd679fa61bd50c6e5eff220e98ef0dedc961f573b6ddc",
+   "sha256": "045953d0597e5df04a5f0a0e5b6969fe8902fb48607377821b84571bf54b5bd4",
    "size": 306,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MH-v2.bin",
+    "sha256": "ee1d895d54144ece9255841f2999be9afeefb6609c75adf78fc92bf41896931b",
+    "size": 310
+   }
   },
   "MK": {
    "continent": "europe",
    "countries": [
     "MK"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MK-v1.bin",
-   "sha256": "a7b7e2586dc392241c74636b6403d622b6751a78ccfda51547c3a9da73ff9db1",
-   "size": 193264,
-   "tag": "data-2026-12-07"
+   "sha256": "ca3e2ffae4edb1ebaa01e3eee47da37260f742ddafa428bcccac42de6c1c6d30",
+   "size": 193250,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MK-v2.bin",
+    "sha256": "ed1c15f9e253d93a0897378e5d580b67a889a4f598be16b7a50a79e7ec513a81",
+    "size": 389561
+   }
   },
   "ML": {
    "continent": "africa",
    "countries": [
     "ML"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-ML-v1.bin",
-   "sha256": "bd2e282d96c4e340b06c8edbb23f9a1c105b1bc37985efaa92624fc6f0d07d99",
-   "size": 26365,
-   "tag": "data-2026-12-07"
+   "sha256": "1a37e1446209bab61640d83df01aba1e9df3cddf018090da5e815abf5e7e496b",
+   "size": 26376,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-ML-v2.bin",
+    "sha256": "499d06306ca26937ebc9030673663aa335fdf68c6a453c83f4994030de824569",
+    "size": 865477
+   }
   },
   "MM": {
    "continent": "asia",
    "countries": [
     "MM"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MM-v1.bin",
-   "sha256": "0f0a4aa9d114b320663780a9cf82948c2f050de8333ec0f083df9530f75aed3b",
-   "size": 138745,
-   "tag": "data-2026-12-07"
+   "sha256": "48031b920462ce9b3c2163455bc9eee5ab9ca65c16687cb20e38bdef2cdb1c20",
+   "size": 141437,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MM-v2.bin",
+    "sha256": "e5d96315fa3eb9975d1d0580c2a49b3e205408ade09568ee595743bca1aa025f",
+    "size": 997437
+   }
   },
   "MN": {
    "continent": "asia",
    "countries": [
     "MN"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MN-v1.bin",
-   "sha256": "9cc6781f64ca5123289d3fbad3541e213df07ae71f2d693b178450d80cf3b521",
-   "size": 244682,
-   "tag": "data-2026-12-07"
+   "sha256": "d0680b91308223b39fdfed1997c6a2be2a6e9558519a05e5a99a2fae159dfaa6",
+   "size": 245154,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MN-v2.bin",
+    "sha256": "88440ff10936265d8106db76b6ba0df2603aa8de8a5f60b646a15e7ed58af84d",
+    "size": 640003
+   }
   },
   "MQ": {
    "continent": "north-america",
    "countries": [
     "MQ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MQ-v1.bin",
-   "sha256": "3d5cbf08510f8db5d769ec832b69c98af6c3c57d8f98168b67b699f063d3be9f",
+   "sha256": "e41a4cac763d59a08a406f7e0c5b97c0da7db4c2902e09274c90226cf04f9fff",
    "size": 22126,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MQ-v2.bin",
+    "sha256": "84decb71fe1f1b02324d2423dfdfe419e2d561188a1e8daf2a51db97db439e49",
+    "size": 80601
+   }
   },
   "MR": {
    "continent": "africa",
    "countries": [
     "MR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MR-v1.bin",
-   "sha256": "c6fc3de730205bf9af377cbee3b8546933b4412f9dee3e4750df08383c929ad4",
+   "sha256": "1dcaa129a8672f2a193ca423466587b941d148a06480700d872951014d72ad90",
    "size": 20788,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MR-v2.bin",
+    "sha256": "ff78d8a1fbe2a8129c67ed11b9787abe7058cd6d498a63cbcf83a8bd783db490",
+    "size": 94705
+   }
   },
   "MT": {
    "continent": "europe",
    "countries": [
     "MT"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MT-v1.bin",
-   "sha256": "dd232245d43c23c2aa9af8828b23df433bffa5d7191ba7e257c975e430c79a42",
-   "size": 57676,
-   "tag": "data-2026-12-07"
+   "sha256": "aa45fefb26f2471c3f3b5771086b3e5dc25dca090673879e397624dfc21216cf",
+   "size": 57769,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MT-v2.bin",
+    "sha256": "4531d7ec5b365378b56946667f2f75a9f403ebdb11a0913192fc7357efd68b26",
+    "size": 105306
+   }
   },
   "MU": {
    "continent": "africa",
@@ -1305,33 +1770,48 @@
    "countries": [
     "MV"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MV-v1.bin",
-   "sha256": "ba7b58f9f010221d799cec792477679e3886813f393d7e61667b63ed97851a78",
+   "sha256": "e3c1580483c6a877457b589ebc46ca691c1ddbca8af1b74f01d8d0e73ce4c5e9",
    "size": 5461,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MV-v2.bin",
+    "sha256": "f673d7c32510ec623c94771e8a5fb175b4d5a7811d053e7030dfd8fdbcc995ce",
+    "size": 8061
+   }
   },
   "MW": {
    "continent": "africa",
    "countries": [
     "MW"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MW-v1.bin",
-   "sha256": "c15edf3cd5612437cc310983ebbd6db0baacf54d80ae9898ede3a2daa6395fd2",
+   "sha256": "4204114de76fccc9c4f82bd1d62712d7ab91862e76ab4f06f41e2ece60d456a1",
    "size": 41505,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MW-v2.bin",
+    "sha256": "f64c1c63e7ff3396d466d90557bef17a20a18f5fa2a57928912a7ef3ad403d5e",
+    "size": 323797
+   }
   },
   "MX": {
    "continent": "north-america",
    "countries": [
     "MX"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MX-v1.bin",
-   "sha256": "922e35e637574acbc7270855c13ad092561209846ca44d84fd517c08981806fb",
-   "size": 3220489,
-   "tag": "data-2026-12-07"
+   "sha256": "fb77055f9b4ff3b5c185bd47399aa06100cad5ac4347285ed2276f373b8367e4",
+   "size": 3220601,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MX-v2.bin",
+    "sha256": "048b6a7a4f088cbf385be77c7f3efdeeba9838f6cc1fd5c7003328059bf12dc5",
+    "size": 6415200
+   }
   },
   "MY": {
    "continent": "asia",
@@ -1340,11 +1820,16 @@
     "SG",
     "BN"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-MY-v1.bin",
-   "sha256": "65916fcc13c1354c81a420b64be8308711e6f17b1e71fbec66aaf6793810ed8a",
-   "size": 1171791,
-   "tag": "data-2026-12-07"
+   "sha256": "0fd48e503886b8f6914dd8c1f056dc0a28da3596ec42ef0f3e82cbb53c60681d",
+   "size": 1174581,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-MY-v2.bin",
+    "sha256": "c9a7932c127c7d77c62ca8b4eeeeda97999434bf339c3c93003030682030544b",
+    "size": 2450184
+   }
   },
   "MZ": {
    "continent": "africa",
@@ -1362,22 +1847,32 @@
    "countries": [
     "NA"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NA-v1.bin",
-   "sha256": "79697ec71a69b89bf5137b9baa6ebab9ade690937a4ce00989db5d6434a1ef8a",
-   "size": 1019659,
-   "tag": "data-2026-12-07"
+   "sha256": "6b8b0d5b5a580f1b08ff8f2604cc71534aaebda879862ccdd7503c6cefaf9096",
+   "size": 1019809,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NA-v2.bin",
+    "sha256": "5f698a8c1991e0329972174085958792d149fb458fd2fa5fd96c4a452585d2fb",
+    "size": 1200942
+   }
   },
   "NC": {
    "continent": "oceania",
    "countries": [
     "NC"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NC-v1.bin",
-   "sha256": "43366070e451e29c5cd1bf09f7edc20ee3b07309c96eaba75d4f94ea92361b03",
-   "size": 257481,
-   "tag": "data-2026-12-07"
+   "sha256": "5fc974d61fc8142f1d57195b6260d0fee329515a4e6a83cc58b326b653cc3b6f",
+   "size": 257492,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NC-v2.bin",
+    "sha256": "1260ba22eb7787bdfa404aa7372219493e3317714ad94c3442f8c4dd7fb7e3db",
+    "size": 319264
+   }
   },
   "NE": {
    "continent": "africa",
@@ -1395,154 +1890,224 @@
    "countries": [
     "NG"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NG-v1.bin",
-   "sha256": "283eb58b38908193dbb2d500f786b68727271bf858543aed8aee2c84e16957df",
-   "size": 122093,
-   "tag": "data-2026-12-07"
+   "sha256": "c2e0bb46962dd64d3c459518db2961bb2a49710851c015818d16278ca88607b0",
+   "size": 122177,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NG-v2.bin",
+    "sha256": "e415cffc0e8b19812c9ef61f7630c333b45a2a8a914888dc88d7febcc680504a",
+    "size": 977896
+   }
   },
   "NI": {
    "continent": "north-america",
    "countries": [
     "NI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NI-v1.bin",
-   "sha256": "7d6b1ffbc8db50407068e99daa82807ef33e13d56ed16477e4ca060d063afbe4",
-   "size": 150011,
-   "tag": "data-2026-12-07"
+   "sha256": "ba1b4f6cae03daba6bc663ab0c28021ea723b2a87db811d80003e315f215177c",
+   "size": 149413,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NI-v2.bin",
+    "sha256": "3ec64e41d10f527a7f9a5171f5d68f9719d2e9adda99684d2c54b28b0a066404",
+    "size": 423884
+   }
   },
   "NL": {
    "continent": "europe",
    "countries": [
     "NL"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NL-v1.bin",
-   "sha256": "921a4d3e6a9a967fb2328b6f1cbb42de308a6a497612f45b94efeb5f40b4f9e7",
-   "size": 9217437,
-   "tag": "data-2026-12-07"
+   "sha256": "58fb5e8f08cba257e54ac68a954fda62cab0b222ff70ee8dcf8622c804d5aeac",
+   "size": 9223525,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NL-v2.bin",
+    "sha256": "3792d4363a42e3c8d280a46eb7508f802e7590a902f3f3905ca19070f6fa7cee",
+    "size": 12560396
+   }
   },
   "NO": {
    "continent": "europe",
    "countries": [
     "NO"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-NO-v1.bin",
-   "sha256": "b5ae1927fce0440fa51d03db52d8ca59f6a430d2ad686f7d876e18479804decb",
-   "size": 4238268,
-   "tag": "data-2026-11-10"
+   "sha256": "417856d218ac13edb39095fdf87c62a0f841359189c9208f913eb7a90358d3ce",
+   "size": 4246839,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NO-v2.bin",
+    "sha256": "a1c1ef1c1f2a38a4b504391b9de7a9de2dd520d8e560e38580be884494486bc5",
+    "size": 5157768
+   }
   },
   "NP": {
    "continent": "asia",
    "countries": [
     "NP"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-NP-v1.bin",
-   "sha256": "100e835b228105fcb494513e4d37d752186a3564d7c1e4f64000d2cac8025ba7",
-   "size": 147109,
-   "tag": "data-2026-11-10"
+   "sha256": "9d1175524268f8de7d40be535adac3edb96b8c43ca261726c809973f4276db03",
+   "size": 145728,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NP-v2.bin",
+    "sha256": "849575ae3a33a66349822c426aeb4f3b972849fcdd1a5d8ec3dcf5faf6c1de52",
+    "size": 2082361
+   }
   },
   "NR": {
    "continent": "oceania",
    "countries": [
     "NR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NR-v1.bin",
-   "sha256": "a7065fd4fd48e7bb47d019dedd31b83e6cdd1cc62983de9397fbfee6a0b4a565",
+   "sha256": "be12af44f05d58dbba9ce8a24a2cd13755f817337f3fbd5939036ac8d0a756c9",
    "size": 2778,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NR-v2.bin",
+    "sha256": "a5be674e49993a7b98974e5eb548ea277f9361bedb7953f3344f982100304585",
+    "size": 2888
+   }
   },
   "NU": {
    "continent": "oceania",
    "countries": [
     "NU"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-NU-v1.bin",
-   "sha256": "92668033b20f00e46a3acb3e0fa3393ea3a3e24a3373d3a4f166122e8e351f42",
+   "sha256": "dd7e1fbbaf301a6d0d1f49c48a351b5551604da52584649ba676e4b2cebe22e0",
    "size": 3983,
-   "tag": "data-2026-11-10"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NU-v2.bin",
+    "sha256": "78cbb03128d0fb27d075d22d93d2f88b414a4ea6daa00ae31af3f877e68ff1e3",
+    "size": 4592
+   }
   },
   "NZ": {
    "continent": "oceania",
    "countries": [
     "NZ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-NZ-v1.bin",
-   "sha256": "e9f842e0616b0dad4735b09ef80fde121cabf0b918a9a6ff1f137e125a5edd97",
-   "size": 2184037,
-   "tag": "data-2026-12-07"
+   "sha256": "f512093650221625b87f71d0dacb6bdcb804c0da40b9ab41db431978bc7ceac6",
+   "size": 2186879,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-NZ-v2.bin",
+    "sha256": "2085c492e6f6b655280df31866d8adc65347c6363c33227ad0be4566c4e6bd2f",
+    "size": 2808335
+   }
   },
   "PA": {
    "continent": "north-america",
    "countries": [
     "PA"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PA-v1.bin",
-   "sha256": "5d9f83460d366c85d95ff5addf379ff8ca0577feae1b4008f47045c9127310d0",
-   "size": 190971,
-   "tag": "data-2026-12-07"
+   "sha256": "52d73acad443e1cac3041abce4a3cd45e47165fd77ad20d54ab585c046f83345",
+   "size": 190962,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PA-v2.bin",
+    "sha256": "2a71b6539e08ccefab1ea49a761135e90a54909d41440a49d074fa910e2f5d4b",
+    "size": 282768
+   }
   },
   "PE": {
    "continent": "south-america",
    "countries": [
     "PE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PE-v1.bin",
-   "sha256": "93be71346c48ba24f541def33088f947b30140772e6f37375c019b81eb3087b2",
-   "size": 1342868,
-   "tag": "data-2026-12-07"
+   "sha256": "7cf8dfe3234f3c36114fae193e5044c656ab184044961e173679c326043e5629",
+   "size": 1343707,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PE-v2.bin",
+    "sha256": "14936eeb900e4d47ea4ac4c6334239340c2b3fe085d0921613a35abda4aceb4c",
+    "size": 6089920
+   }
   },
   "PF": {
    "continent": "oceania",
    "countries": [
     "PF"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PF-v1.bin",
-   "sha256": "967e1fb0270e166fba0e5cf0cf4591d1199578d332032d93b78becfa05da769b",
-   "size": 18817,
-   "tag": "data-2026-12-07"
+   "sha256": "9cd69f4f252ba5c31a411fe396da4c683b1ba71619136b6d95ae2515c70d7f83",
+   "size": 18818,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PF-v2.bin",
+    "sha256": "0b4a38e2c858f5877b4250f533fbe44eb965080e10ab11ef24e93a6a2f68be5e",
+    "size": 64904
+   }
   },
   "PG": {
    "continent": "oceania",
    "countries": [
     "PG"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PG-v1.bin",
-   "sha256": "b4e6c0236b04de6fcefeeeef135c3edd7b3679beae7a964c7ceb51ca4f59b8fe",
-   "size": 30802,
-   "tag": "data-2026-12-07"
+   "sha256": "e2d3ec4e1e04b3d4c9f8db326b37d1fe64d795e6d82b6e9cceed48a570d3bead",
+   "size": 31508,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PG-v2.bin",
+    "sha256": "0bcc62481709050707b1ea96bf73fcb4e0b6bc9fa9be2bac93ed4ef6ef896b1e",
+    "size": 49401
+   }
   },
   "PH": {
    "continent": "asia",
    "countries": [
     "PH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PH-v1.bin",
-   "sha256": "2d4a9f87281c7da8fbf774500cea7dbfd00e5afd89e50dc5d6c4c9fef7b18903",
-   "size": 1515504,
-   "tag": "data-2026-12-07"
+   "sha256": "eb31fc2a4003f49ce7710352f9e3f47c211262fa43f8c7ba8dd9cd6474b63656",
+   "size": 1524390,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PH-v2.bin",
+    "sha256": "ad9134a62ea309c82e153284bb7eea12b1858a7780d9b96d426f00360d9b8e24",
+    "size": 2567241
+   }
   },
   "PK": {
    "continent": "asia",
    "countries": [
     "PK"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-PK-v1.bin",
-   "sha256": "c51765268c950549eca85f2c2601a062fc0580ea821ed9e98668352949aa26be",
-   "size": 1219759,
-   "tag": "data-2026-11-10"
+   "sha256": "c90c7fc80ed0449b0893c5571e40ff7188c4d0acad748c2aff9f844d5aa2d384",
+   "size": 1222280,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PK-v2.bin",
+    "sha256": "b9a824d6ab3589f03bce2e3cf240d35804dfb9c8bb709e010ef5156f7d332ecc",
+    "size": 1927459
+   }
   },
   "PL": {
    "continent": "europe",
@@ -1560,22 +2125,32 @@
    "countries": [
     "PR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PR-v1.bin",
-   "sha256": "4418f37e584720201a632e612443b386df233118d8aef660e9d67bbc77a60059",
-   "size": 52298,
-   "tag": "data-2026-12-07"
+   "sha256": "d8b9e8036cfbb7d2ce6363002203871f1b0df8e6e610b9eb8bc0983c50c42bf2",
+   "size": 52311,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PR-v2.bin",
+    "sha256": "9ea0279f4c26e51e2f6394da46c759612caf7d92f2a3588d61ea58fa2e01101f",
+    "size": 492348
+   }
   },
   "PT": {
    "continent": "europe",
    "countries": [
     "PT"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PT-v1.bin",
-   "sha256": "16298f15a5f4a2be860f728cf8a7df713cc1abbe55e0e84cdf4bd39d23cda945",
-   "size": 1687911,
-   "tag": "data-2026-12-07"
+   "sha256": "bce53ae6c32d09de9c8d5472818d185b0c566ecd4633247068b33b1010dcb1a2",
+   "size": 1693179,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PT-v2.bin",
+    "sha256": "d026513fddaab114927765517cb31370d826df6843881e9d03b071915290e6e7",
+    "size": 4302004
+   }
   },
   "PW": {
    "continent": "oceania",
@@ -1593,66 +2168,96 @@
    "countries": [
     "PY"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-PY-v1.bin",
-   "sha256": "ba22f89c7eba1157db3539f91c2bb17e3bb21206ee40d8183f85dc8be2fbacdc",
-   "size": 301835,
-   "tag": "data-2026-12-07"
+   "sha256": "2c7240975814222a426148bf613dc7f5eedd9caeb74037ad52b0572363757ed9",
+   "size": 302213,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-PY-v2.bin",
+    "sha256": "278a79443f8c849e3d4585c74e0d5ce721115e06b275ba264e76762ec740b12e",
+    "size": 690406
+   }
   },
   "RE": {
    "continent": "africa",
    "countries": [
     "RE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-RE-v1.bin",
-   "sha256": "a93875996aca30f57aea54731d6bee6aa50eccab6ca4ceec4391e664589d909c",
-   "size": 115848,
-   "tag": "data-2026-12-07"
+   "sha256": "ca378c7d428a712bde94de7b711b6b4324fbea46c40a105ec1c9c347e32b42e2",
+   "size": 115977,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-RE-v2.bin",
+    "sha256": "6e68b343a0f489d6b92638e115edb1866e64c9bd4c5bdf0ad4299934043baa26",
+    "size": 192251
+   }
   },
   "RO": {
    "continent": "europe",
    "countries": [
     "RO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-RO-v1.bin",
-   "sha256": "0a54d8b711dd7ededf5503748d1e323c3241722facba4108054aab4b14d9501d",
-   "size": 7124169,
-   "tag": "data-2026-12-07"
+   "sha256": "4367fbbb75f428221ab3ac6edaa92c24876f31119df575fa4276b5bcf413254e",
+   "size": 7134685,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-RO-v2.bin",
+    "sha256": "10bbae8d4fa9fd9560b02d002f35055eebd253294cadc0af9b0c4a0ab529dcc2",
+    "size": 9464591
+   }
   },
   "RS": {
    "continent": "europe",
    "countries": [
     "RS"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-RS-v1.bin",
-   "sha256": "3a466e67111384dfaa63d209b86d815dc46d8381fbc1a5777e7ffbd80c19ffe4",
-   "size": 1330412,
-   "tag": "data-2026-12-07"
+   "sha256": "beb92bfddc7b7fc5f36ef91959dc1afc291f14e3c51488c36aacf0798414a5dd",
+   "size": 1332257,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-RS-v2.bin",
+    "sha256": "f5301c7cdfac5f9210f30389e8f220e9a2240ad1444f5e36a50f7b34d5d7b03e",
+    "size": 1947227
+   }
   },
   "RU": {
    "continent": "europe",
    "countries": [
     "RU"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-RU-v1.bin",
-   "sha256": "7980f238a8c161de8adfa8e5f92a52284d98b2fed7325c32cc61c6f861f2c3e6",
-   "size": 9178495,
-   "tag": "data-2026-12-07"
+   "sha256": "aa704a191490930c6228091db9d82e6aed46fb6cefa1d4befe14ca467caaa91a",
+   "size": 9191624,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-RU-v2.bin",
+    "sha256": "079e829c035588779e897164e0c32a786646034d68827ad23d114baf90a0aa56",
+    "size": 27382374
+   }
   },
   "RW": {
    "continent": "africa",
    "countries": [
     "RW"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-RW-v1.bin",
-   "sha256": "b9d2c89d0feed879357a83929195535b7d24b9954b1b62d8dec6f29e25269a70",
-   "size": 28291,
-   "tag": "data-2026-12-07"
+   "sha256": "c979d05f547966f364410ed6f7f8a3bfb315d8b10e42df72cbe65946040de0ac",
+   "size": 28283,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-RW-v2.bin",
+    "sha256": "c880c90226a22d40b7bd4a572676b387a4b2cd1a3257139444bf058e3a84719e",
+    "size": 333885
+   }
   },
   "SA": {
    "continent": "asia",
@@ -1664,33 +2269,48 @@
     "KW",
     "BH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SA-v1.bin",
-   "sha256": "ff7a934087a8f96784cc88f741a658b4a660c49468862d3f18880c37eaa724de",
-   "size": 1758304,
-   "tag": "data-2026-12-07"
+   "sha256": "dcee433eb33fa2d1bb129339f45dd1588b9d52e189c1e43b575b66665bccad21",
+   "size": 1765944,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SA-v2.bin",
+    "sha256": "210021b313af6103d74c16906f5709d7fa0f6463c12d3ef4dbbc161ad75393f5",
+    "size": 3538496
+   }
   },
   "SB": {
    "continent": "oceania",
    "countries": [
     "SB"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SB-v1.bin",
-   "sha256": "f1c41f16edc18c3caa4dbf891ae6c701bf3dba66c105ec027f8923309b4a9f9b",
+   "sha256": "01319b5b3cebb47ba03cade0a0e992e059aaa0203dd3fe0b27a476db2ee54d17",
    "size": 1172,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SB-v2.bin",
+    "sha256": "daa617328fdd354b4f4653eb1026104e0dc19845da793b312680f5846e059183",
+    "size": 1385
+   }
   },
   "SC": {
    "continent": "africa",
    "countries": [
     "SC"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SC-v1.bin",
-   "sha256": "e4516f346ce07d8622fbc9d221ddf4deb1423567548b0b5925de3ca32c59b289",
+   "sha256": "7233dae5c526b4637e4c69a278c3aaba433d7c7990d5a533aa869dd35dd21116",
    "size": 4038,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SC-v2.bin",
+    "sha256": "033ffb742b9264d209ef3336405f4704c472ae25e0d40e6c4c77a23fa242f0f3",
+    "size": 4951
+   }
   },
   "SD": {
    "continent": "africa",
@@ -1708,55 +2328,80 @@
    "countries": [
     "SE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SE-v1.bin",
-   "sha256": "4fb945ec100379108b7e233ad403e7ce35ad27bffb74b3cf5d737d0d249ca42b",
-   "size": 8324364,
-   "tag": "data-2026-12-07"
+   "sha256": "41869d229d7e1a8c0de9b78e9cd25efa1c20b3fb51f370ef50ca175565dde086",
+   "size": 8327629,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SE-v2.bin",
+    "sha256": "04cf5336dd70f99eb9733756500c00178734c45d60b23229fb221aff25f74d87",
+    "size": 10818663
+   }
   },
   "SH": {
    "continent": "africa",
    "countries": [
     "SH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SH-v1.bin",
-   "sha256": "c70f3d5f63efa88ef56b659815f340322cb4519c157c5a87fc69b6babd385a54",
+   "sha256": "5a37c4c41086cfd1159b299118a7244578eb04c4707b326edde2d159090e01df",
    "size": 477,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SH-v2.bin",
+    "sha256": "ad62b6da065a582d6ec7e46e947600a113627369b90c84b9c8b8b6df37a5fbe5",
+    "size": 702
+   }
   },
   "SI": {
    "continent": "europe",
    "countries": [
     "SI"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SI-v1.bin",
-   "sha256": "122fedadd769f73f81f3fa8b0403ceb50bec96c9fa652b2c9f06b44acbf06acc",
-   "size": 532188,
-   "tag": "data-2026-12-07"
+   "sha256": "78d65df4149038703ec8d972ef6f6dd793982134e0794aaff86ac2d76888e6d9",
+   "size": 535472,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SI-v2.bin",
+    "sha256": "549ef8b00f9b9030e85bfb136dee894660b187552ffa8eace200af4a2651330c",
+    "size": 858678
+   }
   },
   "SK": {
    "continent": "europe",
    "countries": [
     "SK"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SK-v1.bin",
-   "sha256": "deafe453e84e661f7bcd16d3cef0760a2028b006420777986269778423f1072d",
-   "size": 1042443,
-   "tag": "data-2026-12-07"
+   "sha256": "cb92d0f0d4bb491717f910047d45a9362666b7e7696b1879d31e72f6ed0fb00e",
+   "size": 1044957,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SK-v2.bin",
+    "sha256": "6bf5ec7907f2670b75009f62e93366c8d2a39684c96e49ba2af792eb216e76cf",
+    "size": 1581108
+   }
   },
   "SL": {
    "continent": "africa",
    "countries": [
     "SL"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SL-v1.bin",
-   "sha256": "0bf2652c2aa8a50e511993b83bdf0bc960619f5d3acee953a104b26c5951267a",
-   "size": 12197,
-   "tag": "data-2026-12-07"
+   "sha256": "1daacde4409540ed717de908be6382fd1bec698bc213573b17ccd652d34dee5f",
+   "size": 12508,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SL-v2.bin",
+    "sha256": "97151bc67b5658c927bf77f96c23ed8ceec4dd9d66ad8f88592b8a29f8f74646",
+    "size": 30961
+   }
   },
   "SN": {
    "continent": "africa",
@@ -1764,44 +2409,64 @@
     "SN",
     "GM"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SN-v1.bin",
-   "sha256": "42c71da7e205cc780c28baa4d0f59ef1f38a6ff4044baf3d8d1698a339fa2676",
-   "size": 104696,
-   "tag": "data-2026-12-07"
+   "sha256": "876654866ed474917a19772972be35cf941fd82354944410ea66cbe991e01e93",
+   "size": 104702,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SN-v2.bin",
+    "sha256": "3212b649e4b0b9cd0b19a6ca69b1a3324cf9227ab11bedb9d1740acd492f07e3",
+    "size": 326147
+   }
   },
   "SO": {
    "continent": "africa",
    "countries": [
     "SO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SO-v1.bin",
-   "sha256": "fec1de0ecb3a2b1c43b4298c93ed7ab275b204535d9bf704fc112ac7f2ff010c",
-   "size": 5997,
-   "tag": "data-2026-12-07"
+   "sha256": "25ecc4e1df04300014845467d4f3cb9f64061709e6f3f05f598a816213e7c275",
+   "size": 5996,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SO-v2.bin",
+    "sha256": "63673e1a7f4261434b2358591605d9f4aa5726b35c5bc3d335b8f11696405cd8",
+    "size": 69085
+   }
   },
   "SR": {
    "continent": "south-america",
    "countries": [
     "SR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SR-v1.bin",
-   "sha256": "baf32b792783bccc0ea415b95f718407627fa76cd4e9d939e21c2e2024da779f",
-   "size": 67744,
-   "tag": "data-2026-12-07"
+   "sha256": "74732d07683dd16cdf7a3fca5e31a187ae7492d90272ebcf7068f2ebf216a5a7",
+   "size": 67814,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SR-v2.bin",
+    "sha256": "566954af8494c6afef5b00a601945ce97b8136d441f77bfd6b0e760fc73ac457",
+    "size": 127399
+   }
   },
   "SS": {
    "continent": "africa",
    "countries": [
     "SS"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-SS-v1.bin",
-   "sha256": "d9e51caa6882a3b921e217e61a03dfe0d68b761c2f6f7776c91f2e472c7322a9",
-   "size": 2998,
-   "tag": "data-2026-11-10"
+   "sha256": "779bca0634e17d950b36e13c41ae1198e1cbf42e1cb9fe92efcc00bed88416fc",
+   "size": 2992,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SS-v2.bin",
+    "sha256": "3d27b3c0632cad544f3b6ab1d8537f9f4de32828b26c037c6c251f19c3eaa948",
+    "size": 191278
+   }
   },
   "ST": {
    "continent": "africa",
@@ -1819,11 +2484,16 @@
    "countries": [
     "SV"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-SV-v1.bin",
-   "sha256": "39d8f50af8af34aa1e760a7502e73638929217403d3d750f3328f564202cae19",
-   "size": 107648,
-   "tag": "data-2026-12-07"
+   "sha256": "d607eda53c685ea7bca556e734d931b4584c329c4233eac83aa02d034430294c",
+   "size": 107656,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-SV-v2.bin",
+    "sha256": "fc162a5b3c18e1ad2f9c34e09e127976218ca25825b120c1cdc380c4a590dea2",
+    "size": 413178
+   }
   },
   "SY": {
    "continent": "asia",
@@ -1852,55 +2522,80 @@
    "countries": [
     "TD"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-TD-v1.bin",
-   "sha256": "758ec2f3b172caec7473d88af0b88fec569f1edfd3f6c650de80e8c8051bfcd9",
+   "sha256": "58e59353eaa8ea58d812c5a76c183f97fd6d9d1e8c57221e457c5035850e34e9",
    "size": 20402,
-   "tag": "data-2026-11-10"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TD-v2.bin",
+    "sha256": "67ac193a394f57c34f8c7bcf8c7857d5313cec378ef51df85bb24d702e445632",
+    "size": 42308
+   }
   },
   "TG": {
    "continent": "africa",
    "countries": [
     "TG"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TG-v1.bin",
-   "sha256": "a9ef6932b25027e07c8ef3d2708fa887809356f6b093c110e19fa4087667c53b",
-   "size": 11913,
-   "tag": "data-2026-12-07"
+   "sha256": "2ace13bdde66cc5b25331826f0de863efbf481f620dba2553df655fc4c93936e",
+   "size": 11689,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TG-v2.bin",
+    "sha256": "c880a8c19ad1d7a1a5f698f1bdea8e2a7c9607d6d5cbf18e29dd96a423ce3e8d",
+    "size": 99065
+   }
   },
   "TH": {
    "continent": "asia",
    "countries": [
     "TH"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TH-v1.bin",
-   "sha256": "e338f5a06b6873913212fb6caa4272c2da05f0ec51da0b8a8014cf1703358529",
-   "size": 550822,
-   "tag": "data-2026-12-07"
+   "sha256": "508308205dca244267b99a8388f1d1446e3f519838774f5614c4d308ab506a1a",
+   "size": 558779,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TH-v2.bin",
+    "sha256": "32c8194cec6e0120d93e02e2bfd58ecc24a2251ba0fecf120b634de1f1e8fb5e",
+    "size": 4735953
+   }
   },
   "TJ": {
    "continent": "asia",
    "countries": [
     "TJ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TJ-v1.bin",
-   "sha256": "1546e4b077f370f21e570429b375bc18018edcaf71f30f72a00835828ab4cdef",
-   "size": 75796,
-   "tag": "data-2026-12-07"
+   "sha256": "8c84cb02982d9df252dc7c92ed9c2845208dbea32abc1ac8bb63b358f8eba59a",
+   "size": 75936,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TJ-v2.bin",
+    "sha256": "4a3a2afbfe2d3e8c34795f1b813ca4e8034e7991fb699abba9e87bedef0661c9",
+    "size": 294958
+   }
   },
   "TL": {
    "continent": "asia",
    "countries": [
     "TL"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-TL-v1.bin",
-   "sha256": "c502e2daf563e5d6ef46e15270f7ea5c7295a0023729ef8a9cf31b6494e1c469",
+   "sha256": "b5ed2f67d77c0e6739171463c95237999244951109c006f240e3d37e24773918",
    "size": 6900,
-   "tag": "data-2026-11-10"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TL-v2.bin",
+    "sha256": "67947bbbdfeb2a69a4da6bee6506fc5e03a1b88efb92953281e0f69710a8571c",
+    "size": 8935
+   }
   },
   "TM": {
    "continent": "asia",
@@ -1918,44 +2613,64 @@
    "countries": [
     "TN"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TN-v1.bin",
-   "sha256": "e4bed894609435ae76e0a9b7936b6f00bf8ed9453ce0db7321d7fb0ee64df92c",
-   "size": 188618,
-   "tag": "data-2026-12-07"
+   "sha256": "846d4d730313256c3d7bae6f81929cb636183dcf55e870e72001d8f0bdfaab79",
+   "size": 190778,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TN-v2.bin",
+    "sha256": "e5380db0fa351cdcf72c561fbd86a9740b031b0c30e2824aa1f67883a3c74bcd",
+    "size": 683542
+   }
   },
   "TO": {
    "continent": "oceania",
    "countries": [
     "TO"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TO-v1.bin",
-   "sha256": "c3a943379fd3f07101fabf03118813a6fc335bd479cbe85408a04c42c73fd030",
+   "sha256": "a16ff0eeb020114bef5f84fe248a7b51112cafda15f23a5d091442e302b273b8",
    "size": 1447,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TO-v2.bin",
+    "sha256": "bd55df3aa67de503d84ccccf33245e5fae70a9959ef6698c5d750bf18292b29e",
+    "size": 1814
+   }
   },
   "TR": {
    "continent": "europe",
    "countries": [
     "TR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TR-v1.bin",
-   "sha256": "034daa6257c93c723aa4549ade5f952be0b79be21dc2c5d0071e99bccaace9fb",
-   "size": 1724538,
-   "tag": "data-2026-12-07"
+   "sha256": "3e873236a209518eec51525b5f5c3efa7fccaeb48710f4593c7416a1f38b3a84",
+   "size": 1727067,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TR-v2.bin",
+    "sha256": "052dd7eece299644306c559e30589c9acc2a72eb54afa37695559df7571e4476",
+    "size": 4563475
+   }
   },
   "TV": {
    "continent": "oceania",
    "countries": [
     "TV"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-TV-v1.bin",
-   "sha256": "751628a516b1a9cf3d99d99c4eb473c721de2366bf0e79bb1827c26a742c3426",
+   "sha256": "4741ae5c453e600430c1e78cf0b7cf4d70830508d4ef1dd465beb1900a37b671",
    "size": 428,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TV-v2.bin",
+    "sha256": "3fb188fc8bd0550583f5b1b20f44f17b0087448e0c4d6837d30f7e16e03ded1a",
+    "size": 508
+   }
   },
   "TW": {
    "continent": "asia",
@@ -1973,11 +2688,16 @@
    "countries": [
     "TZ"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-TZ-v1.bin",
-   "sha256": "1750a296c440864365b90ae9ad36f78e50be19d60d59505801e05c88de537e6e",
-   "size": 201758,
-   "tag": "data-2026-11-10"
+   "sha256": "56854dff1fce306fb40a69980b376394857c8cbda52e900517a175f0403e3501",
+   "size": 203269,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-TZ-v2.bin",
+    "sha256": "e64a9bb6e87409a85e29c3166b6c4b7b205c6a509a8381f1c11a439d56956888",
+    "size": 921754
+   }
   },
   "UA": {
    "continent": "europe",
@@ -2006,44 +2726,64 @@
    "countries": [
     "US"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-US-v1.bin",
-   "sha256": "488d6f881b4e95b81804f330725186e6ea97c43f15168eae99df7c23f782ce9e",
-   "size": 51517628,
-   "tag": "data-2026-12-07"
+   "sha256": "d90d8cacdecc95de7c884c32a8e38e6bcff53ec1f2392d0e8a4e063d047d4d43",
+   "size": 51714321,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-US-v2.bin",
+    "sha256": "7bb55a772b2a879bb8f64144cc222cad8522a62048dfbdaff5acc5638c697bb6",
+    "size": 101024838
+   }
   },
   "UY": {
    "continent": "south-america",
    "countries": [
     "UY"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-UY-v1.bin",
-   "sha256": "3ff38dc755730bddee13f2ea8fd5093951bc73820d5fb120fb8d0d98eab2808e",
-   "size": 212100,
-   "tag": "data-2026-12-07"
+   "sha256": "41cb6cf79645b841c2fa9a6e09800e55fd80933a5cbe046cde926f146b5c070c",
+   "size": 212447,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-UY-v2.bin",
+    "sha256": "f7db14f4ef1e4f1bd18b14797b844b3ecaea0a379102991118d0fcc46e610f35",
+    "size": 555054
+   }
   },
   "UZ": {
    "continent": "asia",
    "countries": [
     "UZ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-UZ-v1.bin",
-   "sha256": "90b89acc452d8606063e63d8b8f3705c1b510cff81ae4a988a357382cfbecded",
-   "size": 314466,
-   "tag": "data-2026-12-07"
+   "sha256": "21d959ca1b7d8638c83c869035ebebee8bd25cca44406a03bc73c973a7a52839",
+   "size": 314852,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-UZ-v2.bin",
+    "sha256": "a8a2512cf04f04a08e7be739ecfe8504742bdac88d15d04e498c7fa023e6c34a",
+    "size": 1211271
+   }
   },
   "VE": {
    "continent": "south-america",
    "countries": [
     "VE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-VE-v1.bin",
-   "sha256": "1d1ce44a333e3667debd47249b8e72140632023fad619094255e5e7c81bc236c",
-   "size": 1048852,
-   "tag": "data-2026-12-07"
+   "sha256": "aa272f9ff605714876f95f6f95c0e70b06e047caf073843b21d3fddaaf87cbdf",
+   "size": 1048907,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-VE-v2.bin",
+    "sha256": "55c04c1bb04a3a3c51bbd2b0e0536925e2cd7487a19f8524df5139d9565acdb8",
+    "size": 2217819
+   }
   },
   "VI": {
    "continent": "north-america",
@@ -2061,11 +2801,16 @@
    "countries": [
     "VN"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-VN-v1.bin",
-   "sha256": "0f95ac2f263540965b86a9b2b764c4663e832d1b4a89241084c7c4ae2fadba2f",
-   "size": 829321,
-   "tag": "data-2026-12-07"
+   "sha256": "2281b5a74c1faa94d57b9f5042446ba54d3c2fdea16e0dd51f4a2e4382daac39",
+   "size": 879769,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-VN-v2.bin",
+    "sha256": "8d9ab2cdd85474d510ef49e311230067de35f18e1bb3eab8e156fd622da9e318",
+    "size": 3458974
+   }
   },
   "VU": {
    "continent": "oceania",
@@ -2105,22 +2850,32 @@
    "countries": [
     "YE"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-YE-v1.bin",
-   "sha256": "de2cb371bc74cd6127d7ea88764ae31eda5f0d431ba7b13cdbccc6d1b67523a0",
+   "sha256": "30083f1424c4ed6dcaf6534821588ba823a71f31adc4d23a73eb0e841ebcb702",
    "size": 138874,
-   "tag": "data-2026-12-07"
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-YE-v2.bin",
+    "sha256": "aed59da9c14605e2c0f472cef90c92febb51d1eef123e198cd57c41c574c04cc",
+    "size": 305470
+   }
   },
   "YT": {
    "continent": "africa",
    "countries": [
     "YT"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-YT-v1.bin",
-   "sha256": "fd66a01145995256e907cf0e57aff0ff2c558ca678478477c4cfe47b4aac5aab",
-   "size": 28711,
-   "tag": "data-2026-12-07"
+   "sha256": "43a8655db655d2739474982cb155de865199efb8bb89450d668317712479c267",
+   "size": 28921,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-YT-v2.bin",
+    "sha256": "f83a47b57dc2fbcabd27cc64199519b97f481e8407f808fc563a6dc1a7f6aa23",
+    "size": 41122
+   }
   },
   "ZA": {
    "continent": "africa",
@@ -2138,11 +2893,16 @@
    "countries": [
     "ZM"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-ZM-v1.bin",
-   "sha256": "1ed859313a3752f10a60a5655504b4f67cd375e23b9c404160660b7431ff3910",
-   "size": 48878,
-   "tag": "data-2026-11-10"
+   "sha256": "e606df4c3b7d00fef9c2a97b8d1a8f4256c667e7d136d89f5d250437464ddff1",
+   "size": 48909,
+   "tag": "data-2026-12-20",
+   "v2": {
+    "file": "roads-ZM-v2.bin",
+    "sha256": "81864ea261b6b5d462c4f10b8b2be630a52dcaea7c63d0232a9a118af83da092",
+    "size": 785971
+   }
   },
   "ZW": {
    "continent": "africa",
