@@ -43,4 +43,20 @@ A block, after inflating:
   node where a bigger and a smaller road meet stands 5 m into the smaller one, and level crossings only on tram
   tracks are left out. The apps then count a sign only right on the car's road (1.5 m instead of 4 m).
 
+## Pack format 2 (Tespit 2.0)
+
+`roads-XX-v2.bin`, built and published next to format 1 from the same data (format 1 stays byte for byte as before,
+for the apps up to 1.1.25). The manifest describes it in each pack's entry under `v2` (`file`, `size`, `sha256`; the
+`tag` and `dataDate` are the pack's); `format` in the manifest stays 1.
+
+Differences to format 1:
+
+- Header: format `u8` = 2.
+- A block starts with the cell's string table: `varint` count, then per string `varint` byte length and UTF-8 bytes.
+- Every road piece carries, right after its flags, two `varint`s: its road's name and number (OSM `name`, `ref`; a
+  list such as `B 4;B 88` reads `B 4 / B 88`), each 0 for none, else 1 + the string's place in the table.
+- Flags bit 7: a label-only piece, a numbered road (`ref`) without limit or overtaking ban; speed 255. It only names
+  the road under the car (TorstenP, 12/2026: on an unnamed country road the phone's address lookup named a street
+  beside it); the apps take no limit, ban or sign from it.
+
 Code: MIT. Data: ODbL 1.0.

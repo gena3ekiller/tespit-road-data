@@ -14,6 +14,10 @@ Usage: build_pack.py CC YYYY-MM-DD raw/<extract>-latest.osm.pbf [more extracts o
    a bigger and a smaller road meet moves 5 m into the smaller one, which it belongs to; a level crossing only on
    tram tracks is left out (no St Andrew's cross there). Packs from this date on
    let the app ask for a sign right on its road (`RoadMatcher` in both apps).
+5. Format 2 (Tespit 2.0, 20.12.2026, TorstenP: an unnamed L road showed a side street's name): the same pack again
+   as `roads-XX-v2.bin`, every piece with its road's name and number (`name`, `ref`), and numbered roads without a
+   limit as label-only pieces, so the app can name the road under the car. Format 1 stays byte for byte as before
+   for the apps up to 1.1.25.
 
 Code MIT, data ODbL 1.0 (© OpenStreetMap contributors).
 """
@@ -28,6 +32,9 @@ import sys
 import zlib
 
 FORMAT_VERSION = 1
+FORMAT_LABELS = 2       # format 1 plus names, numbers and label-only pieces (README)
+LABEL_ONLY = 0x80       # flags bit 7 in format 2: the piece names its road only, no limit and no ban
+MAX_LABEL_BYTES = 120
 CELL_E5 = 5000          # 0.05° in 1e-5 degrees
 CELL_DEG = CELL_E5 / 1e5
 MAX_PIECE_M = 800.0
@@ -208,8 +215,12 @@ def run(cmd):
 FILTER = ["w/maxspeed", "w/maxspeed:forward", "w/maxspeed:backward", "w/overtaking", "w/overtaking:forward",
           "w/overtaking:backward", "n/highway=stop,give_way,crossing", "n/railway=level_crossing",
           # Only to tell a tram crossing from a level crossing with a St Andrew's cross (never written).
-          "w/railway=tram,rail,light_rail,narrow_gauge"]
+          "w/railway=tram,rail,light_rail,narrow_gauge",
+          # Format 2: numbered roads without a limit carry their number (non-roads with a ref are dropped later).
+          "w/ref"]
 TRAM = {"tram"}
+# The tracks that tell a level crossing (the filter's railway types); other ways with a ref („w/ref“) never count.
+RAILS = {"tram", "rail", "light_rail", "narrow_gauge"}
 
 
 def filtered_features(country, pbfs, work):
@@ -277,6 +288,29 @@ def road_entries(tags):
     return road_class, entries, tags.get("oneway") == "-1"
 
 
+def road_label(tags):
+    """The road's name and number as the app shows them; a list of numbers („B 4;B 88“) reads „B 4 / B 88“."""
+    def clean(value):
+        if not value:
+            return None
+        value = " / ".join(part.strip() for part in value.split(";") if part.strip())
+        if not value:
+            return None
+        while len(value.encode("utf-8")) > MAX_LABEL_BYTES:
+            value = value[:-1]
+        return value
+    return clean(tags.get("name")), clean(tags.get("ref"))
+
+
+def label_only_direction(tags):
+    """A numbered road without limit or ban: written in format 2 with its number only; None otherwise."""
+    if ROAD_CLASSES.get(tags.get("highway")) is None or not road_label(tags)[1]:
+        return None
+    oneway = tags.get("oneway") in ("yes", "1", "true", "-1") or tags.get("highway") in ("motorway", "motorway_link") \
+        or tags.get("junction") == "roundabout"
+    return 1 if oneway else 0
+
+
 SIGN_INTO_MINOR_M = 5.0
 
 
@@ -299,6 +333,8 @@ def place_signs(lines, stats):
         tags = feature.get("properties") or {}
         if tags.get("railway") and not tags.get("highway"):
             # A crossing node only on tram tracks is no level crossing with a sign (Munich's Leopoldstraße).
+            if tags["railway"] not in RAILS:
+                continue
             for point in geometry["coordinates"]:
                 sign = signs.get(tuple(point))
                 if sign is not None and sign["kind"] == SIGN_LEVEL_CROSSING:
@@ -342,24 +378,42 @@ def place_signs(lines, stats):
     return out, keep, added
 
 
-def build(country, pbfs, data_date, out_dir="dist", work="work"):
-    # Each piece and sign is written into its cell's bytes at once, so Germany fits in memory.
-    cells = {}
-    stats = {"roads": 0, "pieces": 0, "signs": 0, "skipped": 0}
+class PackWriter:
+    """The cells of one pack file. Format 2 adds each cell's string table and, per piece, its name and number."""
 
-    def cell(lon, lat):
+    def __init__(self, version):
+        self.version = version
+        self.cells = {}
+
+    def cell(self, lon, lat):
         key = cell_of(lon, lat)
-        entry = cells.get(key)
+        entry = self.cells.get(key)
         if entry is None:
-            entry = cells[key] = {"key": key, "roads": bytearray(), "road_count": 0, "signs": bytearray(), "sign_count": 0}
+            entry = self.cells[key] = {"key": key, "roads": bytearray(), "road_count": 0, "signs": bytearray(),
+                                       "sign_count": 0, "strings": {}}
         return entry
 
-    def add_road(target, direction, speed, overtaking, road_class, piece):
+    def string(self, target, value):
+        """0 for none, else 1 + the string's place in the cell's table."""
+        if not value:
+            return 0
+        table = target["strings"]
+        if value not in table:
+            table[value] = len(table)
+        return table[value] + 1
+
+    def add_road(self, mid, direction, speed, overtaking, road_class, piece, label=(None, None), label_only=False):
+        target = self.cell(mid[0], mid[1])
         origin_lat, origin_lon = target["key"][0] * CELL_E5, target["key"][1] * CELL_E5
         kmh, mph = speed if speed else (255, False)   # 255: no limit known, the piece carries a ban only
         flags = direction | (4 if mph else 0) | (8 if overtaking else 0) | (road_class << 4)
+        if label_only:
+            flags |= LABEL_ONLY
         body = target["roads"]
-        body += bytes([kmh, flags]) + varint(len(piece))
+        body += bytes([kmh, flags])
+        if self.version >= FORMAT_LABELS:
+            body += varint(self.string(target, label[0])) + varint(self.string(target, label[1]))
+        body += varint(len(piece))
         last_lat, last_lon = origin_lat, origin_lon
         for lon, lat in piece:
             # The first point relative to the cell's corner (a piece may reach past its cell), then deltas.
@@ -368,17 +422,56 @@ def build(country, pbfs, data_date, out_dir="dist", work="work"):
             last_lat, last_lon = lat5, lon5
         target["road_count"] += 1
 
-    def add_sign(kind, lon, lat):
-        target = cell(lon, lat)
+    def add_sign(self, kind, lon, lat):
+        target = self.cell(lon, lat)
         origin_lat, origin_lon = target["key"][0] * CELL_E5, target["key"][1] * CELL_E5
         target["signs"] += bytes([kind]) + varint(zigzag(e5(lat) - origin_lat)) + varint(zigzag(e5(lon) - origin_lon))
         target["sign_count"] += 1
+
+    def write(self, country, data_date, out_dir):
+        keys = sorted(self.cells)
+        blocks = []
+        for key in keys:
+            entry = self.cells[key]
+            body = bytearray()
+            if self.version >= FORMAT_LABELS:
+                body += varint(len(entry["strings"]))
+                for value in entry["strings"]:      # insertion order is the index order
+                    encoded = value.encode("utf-8")
+                    body += varint(len(encoded)) + encoded
+            body += varint(entry["road_count"]) + bytes(entry["roads"]) + varint(entry["sign_count"]) + bytes(entry["signs"])
+            compressor = zlib.compressobj(9, zlib.DEFLATED, -15)
+            blocks.append(compressor.compress(bytes(body)) + compressor.flush())
+        header = b"TSRD" + struct.pack("<BH2s10sI", self.version, CELL_E5, country.encode(), data_date.encode(), len(keys))
+        index_size = len(keys) * 16
+        offset = len(header) + index_size
+        index = bytearray()
+        for key, block in zip(keys, blocks):
+            index += struct.pack("<iiII", key[0], key[1], offset, len(block))
+            offset += len(block)
+        path = os.path.join(out_dir, f"roads-{country}-v{self.version}.bin")
+        with open(path, "wb") as handle:
+            handle.write(header)
+            handle.write(index)
+            for block in blocks:
+                handle.write(block)
+        data = open(path, "rb").read()
+        return {"cells": len(keys), "size": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                "file": os.path.basename(path)}
+
+
+def build(country, pbfs, data_date, out_dir="dist", work="work"):
+    # Each piece and sign is written into its cell's bytes at once, so Germany fits in memory (twice: both formats).
+    plain, labelled = PackWriter(FORMAT_VERSION), PackWriter(FORMAT_LABELS)
+    writers = (plain, labelled)
+    stats = {"roads": 0, "pieces": 0, "signs": 0, "skipped": 0, "label_roads": 0, "label_pieces": 0}
 
     stats.update(signs_off_road=0, signs_moved=0, tram_crossings=0)
     lines = filtered_features(country, pbfs, work)
     placed, keep, added = place_signs(lines, stats)
     for kind, lon, lat in placed:
-        add_sign(kind, lon, lat)
+        for writer in writers:
+            writer.add_sign(kind, lon, lat)
         stats["signs"] += 1
     road = -1
     for feature in read_features(lines):
@@ -389,8 +482,21 @@ def build(country, pbfs, data_date, out_dir="dist", work="work"):
         if tags.get("railway") and not tags.get("highway"):
             continue
         written = road_entries(tags)
+        label = road_label(tags)
         if written is None:
             stats["skipped"] += 1
+            direction = label_only_direction(tags)
+            if direction is None:
+                continue
+            # Format 2 only: the road's number without a limit, so the app does not take a side street's name.
+            points = list(geometry["coordinates"])
+            if tags.get("oneway") == "-1":
+                points = list(reversed(points))
+            stats["label_roads"] += 1
+            for piece in pieces(simplify(points, SIMPLIFY_M)):
+                labelled.add_road(piece[len(piece) // 2], direction, None, False, ROAD_CLASSES[tags["highway"]], piece,
+                                  label, label_only=True)
+                stats["label_pieces"] += 1
             continue
         road += 1
         road_class, entries, reverse = written
@@ -407,35 +513,14 @@ def build(country, pbfs, data_date, out_dir="dist", work="work"):
         simple = simplify(points, SIMPLIFY_M, fixed)
         for piece in pieces(simple):
             mid = piece[len(piece) // 2]
-            target = cell(mid[0], mid[1])
             for direction, speed, overtaking in entries:
-                add_road(target, direction, speed, overtaking, road_class, piece)
+                plain.add_road(mid, direction, speed, overtaking, road_class, piece)
+                labelled.add_road(mid, direction, speed, overtaking, road_class, piece, label)
                 stats["pieces"] += 1
 
     os.makedirs(out_dir, exist_ok=True)
-    keys = sorted(cells)
-    blocks = []
-    for key in keys:
-        entry = cells[key]
-        body = varint(entry["road_count"]) + bytes(entry["roads"]) + varint(entry["sign_count"]) + bytes(entry["signs"])
-        compressor = zlib.compressobj(9, zlib.DEFLATED, -15)
-        blocks.append(compressor.compress(bytes(body)) + compressor.flush())
-
-    header = b"TSRD" + struct.pack("<BH2s10sI", FORMAT_VERSION, CELL_E5, country.encode(), data_date.encode(), len(keys))
-    index_size = len(keys) * 16
-    offset = len(header) + index_size
-    index = bytearray()
-    for key, block in zip(keys, blocks):
-        index += struct.pack("<iiII", key[0], key[1], offset, len(block))
-        offset += len(block)
-    path = os.path.join(out_dir, f"roads-{country}-v{FORMAT_VERSION}.bin")
-    with open(path, "wb") as handle:
-        handle.write(header)
-        handle.write(index)
-        for block in blocks:
-            handle.write(block)
-    data = open(path, "rb").read()
-    stats.update(cells=len(keys), size=len(data), sha256=hashlib.sha256(data).hexdigest(), file=os.path.basename(path))
+    stats.update(plain.write(country, data_date, out_dir))
+    stats["v2"] = labelled.write(country, data_date, out_dir)
     print(json.dumps(stats), flush=True)
     return stats
 

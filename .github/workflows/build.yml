@@ -81,10 +81,11 @@ jobs:
           python3 "$GITHUB_WORKSPACE/build_pack.py" "${{ matrix.id }}" "${{ needs.plan.outputs.date }}" extract-*.osm.pbf
           rm -rf work extract-*.osm.pbf
           python3 "$GITHUB_WORKSPACE/read_pack.py" "dist/roads-${{ matrix.id }}-v1.bin" | head -5 || true
+          python3 "$GITHUB_WORKSPACE/read_pack.py" "dist/roads-${{ matrix.id }}-v2.bin" | head -5 || true
       - uses: actions/upload-artifact@v4
         with:
           name: pack-${{ matrix.id }}
-          path: /mnt/work/dist/roads-${{ matrix.id }}-v1.bin
+          path: /mnt/work/dist/roads-${{ matrix.id }}-v*.bin
           retention-days: 7
           compression-level: 0
           if-no-files-found: error

@@ -4,8 +4,10 @@
 - One release per data date (tag data-YYYY-MM-DD, .2, .3 … on the same day); releases are never overwritten and
   stay at least 180 days (ODbL).
 - manifest.json carries no URLs; the app builds them from tag and file name and checks size and SHA-256.
+- Format 2 (Tespit 2.0, road names and numbers) rides along: `roads-XX-v2.bin` in the same release, described in the
+  pack's entry under `v2` (file, size, sha256). Apps up to 1.1.25 read `file` (format 1) and never see it.
 
-publish.py                 release dist/roads-*-v1.bin, write manifest.json (then commit and push)
+publish.py                 release dist/roads-*-v1.bin (and -v2.bin), write manifest.json (then commit and push)
 publish.py --dist DIR      the packs from another folder (the GitHub run)
 publish.py --dry-run       only write manifest.json
 publish.py --off / --on    emergency switch: enabled=false (the app removes its packs)
@@ -27,6 +29,7 @@ DIST = B / 'dist'
 MANIFEST = B / 'manifest.json'
 MIN_APP_VERSION = '1.1.17'
 FORMAT = 1
+FORMAT_LABELS = 2
 
 
 def sha256(data):
@@ -50,11 +53,23 @@ def existing_tags():
     return {r['tagName'] for r in json.loads(out.stdout or '[]')} if out.returncode == 0 else set()
 
 
-def pack_header(data):
+def pack_header(data, version=FORMAT):
     """Pack id, data date and cell count."""
-    if data[:4] != b'TSRD' or data[4] != FORMAT:
-        sys.exit('not a road pack of format 1')
+    if data[:4] != b'TSRD' or data[4] != version:
+        sys.exit(f'not a road pack of format {version}')
     return data[7:9].decode(), data[9:19].decode(), int.from_bytes(data[19:23], 'little')
+
+
+def labelled_pack(path, country, data_date):
+    """The format-2 pack built with the format-1 one, or None (then the apps keep to format 1)."""
+    labelled = path.with_name(f'roads-{country}-v{FORMAT_LABELS}.bin')
+    if not labelled.exists():
+        return None
+    data = labelled.read_bytes()
+    if pack_header(data, FORMAT_LABELS)[:2] != (country, data_date):
+        print(f'{labelled.name}: does not match {path.name}, left out')
+        return None
+    return labelled, {'file': labelled.name, 'size': len(data), 'sha256': sha256(data)}
 
 
 def publish(dry_run, dist):
@@ -82,9 +97,14 @@ def publish(dry_run, dist):
             continue
         entry = {'file': path.name, 'size': len(data), 'sha256': sha256(data), 'dataDate': data_date,
                  'continent': region['continent'], 'countries': region['countries']}
-        if previous.get('sha256') == entry['sha256']:
+        pack_files = [path]
+        labelled = labelled_pack(path, country, data_date)
+        if labelled:
+            pack_files.append(labelled[0])
+            entry['v2'] = labelled[1]
+        if previous.get('sha256') == entry['sha256'] and previous.get('v2') == entry.get('v2'):
             continue
-        changed[country] = (path, entry)
+        changed[country] = (pack_files, entry)
         dates.add(entry['dataDate'])
     if not changed:
         print('Unchanged, no new release')
@@ -95,16 +115,18 @@ def publish(dry_run, dist):
     while tag in tags:
         n += 1
         tag = f'data-{date}.{n}'
-    for country, (path, entry) in changed.items():
+    for country, (_, entry) in changed.items():
         manifest['packs'][country] = dict(entry, tag=tag)
     if dry_run:
         write_manifest(manifest)
         return
     notes = (f'Road data (speed limits, overtaking bans, stop and give-way signs, level crossings, zebra crossings), '
-             f'OpenStreetMap as of {date}, {len(changed)} packs: {", ".join(sorted(changed))}.\n\n'
+             f'OpenStreetMap as of {date}, {len(changed)} packs: {", ".join(sorted(changed))}. '
+             '-v2 files: the same with road names and numbers (format 2).\n\n'
              'Extracts from Geofabrik (download.geofabrik.de). '
              '© OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright')
-    subprocess.run(['gh', 'release', 'create', tag, *[str(p) for p, _ in changed.values()], '--repo', REPO,
+    uploads = [str(p) for pack_files, _ in changed.values() for p in pack_files]
+    subprocess.run(['gh', 'release', 'create', tag, *uploads, '--repo', REPO,
                     '--title', f'Data {date}', '--notes', notes], check=True)
     write_manifest(manifest)
     print('Now commit and push manifest.json.')
