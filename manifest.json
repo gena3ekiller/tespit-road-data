@@ -155,11 +155,16 @@
    "countries": [
     "AZ"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-AZ-v1.bin",
-   "sha256": "5367a682144dc24eeff5947aba6b7dc109dec3d8de6f7a5eb2826ae1e3a7dbb1",
-   "size": 1702119,
-   "tag": "data-2026-12-07"
+   "sha256": "7214efa46f0d29336f27e5b0fd05280208b35ffcdf56051b58c422d122ce68c0",
+   "size": 1708250,
+   "tag": "data-2026-12-20.3",
+   "v2": {
+    "file": "roads-AZ-v2.bin",
+    "sha256": "6c451228bf4bd81515c4c9744760d967c28338ef44bd536b30d96e3d8801705f",
+    "size": 2581495
+   }
   },
   "BA": {
    "continent": "europe",
@@ -864,11 +869,16 @@
    "countries": [
     "FR"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-FR-v1.bin",
-   "sha256": "36333990ab5b50d3a03403715017ac713edf993c05380e5e5ef31826191faa3b",
-   "size": 26208596,
-   "tag": "data-2026-12-07"
+   "sha256": "8e06d0a538dfaf4d6ce9ea1df77acb2cdd373291639ba0b4e5c3b61eae8c69de",
+   "size": 26281973,
+   "tag": "data-2026-12-20.3",
+   "v2": {
+    "file": "roads-FR-v2.bin",
+    "sha256": "c7889288dae25c43089bd3670b2526e9ec2b8d1d0c7259d2bf965b79132b3754",
+    "size": 46526751
+   }
   },
   "GA": {
    "continent": "africa",
@@ -2600,11 +2610,16 @@
    "countries": [
     "SY"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-SY-v1.bin",
-   "sha256": "ca0b1280c010d4d34b324cc050064fdac76aa8382a0555e13c7626a4080e027a",
-   "size": 70109,
-   "tag": "data-2026-11-10"
+   "sha256": "98dd7d137540a4b211dd31098f680d7af0e7da258bc2128e613925c8d2b8cc45",
+   "size": 70372,
+   "tag": "data-2026-12-20.3",
+   "v2": {
+    "file": "roads-SY-v2.bin",
+    "sha256": "1f703c4ffecd64d4ddbe131f9bf6815a10dcc216d0db0efb0e4525890f1aab51",
+    "size": 232725
+   }
   },
   "SZ": {
    "continent": "africa",
@@ -2819,11 +2834,16 @@
    "countries": [
     "UA"
    ],
-   "dataDate": "2026-12-07",
+   "dataDate": "2026-12-20",
    "file": "roads-UA-v1.bin",
-   "sha256": "25bb40f2db259342576d0f9be60b945d1e68d99dcb1f4c1d9feed17220396fca",
-   "size": 2334950,
-   "tag": "data-2026-12-07"
+   "sha256": "6d90a39bd350ac182bf0cee522e521abe2ebf0d185594025e0be0a84ece23377",
+   "size": 2336879,
+   "tag": "data-2026-12-20.3",
+   "v2": {
+    "file": "roads-UA-v2.bin",
+    "sha256": "668f2d676d15a990e4c8ff32f0cf22cd436c970291113bc2660f5598bad6537e",
+    "size": 7012867
+   }
   },
   "UG": {
    "continent": "africa",
