@@ -219,7 +219,11 @@ REGIONS = [
     ('ZW', 'africa', ['africa/zimbabwe'], ['ZW']),
 ]
 
-URL = 'https://download.geofabrik.de/{}-latest.osm.pbf'
+def url(path):
+    """Geofabrik's download of an extract. Since December 2026 every extract lies in a folder of its own
+    (`europe/germany/germany-latest.osm.pbf`); most old addresses still redirect there, the US Virgin Islands' gives
+    404 (run 50675577958)."""
+    return f'https://download.geofabrik.de/{path}/{path.rsplit("/", 1)[-1]}-latest.osm.pbf'
 
 # The largest extracts get a runner to themselves first, so the run ends sooner.
 LARGE = {'US', 'RU', 'DE', 'FR', 'CA', 'GB', 'IT', 'JP', 'BR', 'PL', 'IN', 'CN', 'ES', 'ID', 'NL', 'AU'}
@@ -243,7 +247,7 @@ def check():
 def matrix(only=None):
     wanted = [BY_ID[p.strip().upper()] for p in only.split(',') if p.strip()] if only else list(BY_ID.values())
     wanted.sort(key=lambda r: (r['id'] not in LARGE, r['id']))
-    return [{'id': r['id'], 'large': r['id'] in LARGE, 'urls': ' '.join(URL.format(p) for p in r['paths'])} for r in wanted]
+    return [{'id': r['id'], 'large': r['id'] in LARGE, 'urls': ' '.join(url(p) for p in r['paths'])} for r in wanted]
 
 
 check()

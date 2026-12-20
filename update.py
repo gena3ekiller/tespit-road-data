@@ -17,7 +17,7 @@ import urllib.request
 from pathlib import Path
 
 from build_pack import build
-from countries import BY_ID, URL
+from countries import BY_ID, url
 
 B = Path(__file__).resolve().parent
 
@@ -28,8 +28,8 @@ def download(path):
         return target
     part = target.with_suffix('.part')
     target.parent.mkdir(exist_ok=True)
-    print('download', URL.format(path), flush=True)
-    with urllib.request.urlopen(URL.format(path), timeout=120) as response, open(part, 'wb') as handle:
+    print('download', url(path), flush=True)
+    with urllib.request.urlopen(url(path), timeout=120) as response, open(part, 'wb') as handle:
         while chunk := response.read(1 << 20):
             handle.write(chunk)
     part.replace(target)
