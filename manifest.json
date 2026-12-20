@@ -2930,11 +2930,16 @@
    "countries": [
     "VI"
    ],
-   "dataDate": "2026-11-10",
+   "dataDate": "2026-12-20",
    "file": "roads-VI-v1.bin",
-   "sha256": "9b665f6d0c2cfc72fa63959d8409e99dffa2ff3d6dafdf03517f856c9b9c8699",
-   "size": 10662,
-   "tag": "data-2026-11-10"
+   "sha256": "cef78ee2d255a9b0306774b6f2146305cb3e7e81ea2ec19b7556ddd813eb4ec2",
+   "size": 10659,
+   "tag": "data-2026-12-20.4",
+   "v2": {
+    "file": "roads-VI-v2.bin",
+    "sha256": "294c1a4bfa3f7d4159bb37ecc596ac4f3bdcaaa364618da29490e6234d395ed1",
+    "size": 30505
+   }
   },
   "VN": {
    "continent": "asia",
