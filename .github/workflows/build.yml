@@ -38,6 +38,144 @@ jobs:
           echo "matrix=$(python3 countries.py --matrix "$PACKS")" >> "$GITHUB_OUTPUT"
           echo "date=$(date -u +%F)" >> "$GITHUB_OUTPUT"
 
+  # Geofabrik refuses some of GitHub's machines: whatever is missing after a wave runs again on new ones.
+  build1:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      # Kind to Geofabrik: each machine loads one extract at a time.
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: wave 1, ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bundle
+        with:
+          packs: ${{ matrix.packs }}
+          date: ${{ needs.plan.outputs.date }}
+          large: ${{ matrix.large }}
+          artifact: pack-1-${{ strategy.job-index }}
+
+  rest1:
+    needs: [plan, build1]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.rest.outputs.matrix }}
+      count: ${{ steps.rest.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pack-*
+          path: dist
+          merge-multiple: true
+      - id: rest
+        env:
+          PACKS: ${{ inputs.packs }}
+        run: |
+          mkdir -p dist
+          matrix="$(python3 countries.py --matrix "$PACKS" dist)"
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+          echo "count=$(jq '.include | length' <<< "$matrix")" >> "$GITHUB_OUTPUT"
+          jq -r '"Still missing: " + ([.include[].packs] | join(",") | if . == "" then "none" else . end)' <<< "$matrix" | tee -a "$GITHUB_STEP_SUMMARY"
+
+  build2:
+    needs: [plan, rest1]
+    if: ${{ !cancelled() && needs.rest1.outputs.count != '0' && needs.rest1.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      # Kind to Geofabrik: each machine loads one extract at a time.
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.rest1.outputs.matrix) }}
+    name: wave 2, ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bundle
+        with:
+          packs: ${{ matrix.packs }}
+          date: ${{ needs.plan.outputs.date }}
+          large: ${{ matrix.large }}
+          artifact: pack-2-${{ strategy.job-index }}
+
+  rest2:
+    needs: [plan, build2]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.rest.outputs.matrix }}
+      count: ${{ steps.rest.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pack-*
+          path: dist
+          merge-multiple: true
+      - id: rest
+        env:
+          PACKS: ${{ inputs.packs }}
+        run: |
+          mkdir -p dist
+          matrix="$(python3 countries.py --matrix "$PACKS" dist)"
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+          echo "count=$(jq '.include | length' <<< "$matrix")" >> "$GITHUB_OUTPUT"
+          jq -r '"Still missing: " + ([.include[].packs] | join(",") | if . == "" then "none" else . end)' <<< "$matrix" | tee -a "$GITHUB_STEP_SUMMARY"
+
+  build3:
+    needs: [plan, rest2]
+    if: ${{ !cancelled() && needs.rest2.outputs.count != '0' && needs.rest2.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      # Kind to Geofabrik: each machine loads one extract at a time.
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.rest2.outputs.matrix) }}
+    name: wave 3, ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/bundle
+        with:
+          packs: ${{ matrix.packs }}
+          date: ${{ needs.plan.outputs.date }}
+          large: ${{ matrix.large }}
+          artifact: pack-3-${{ strategy.job-index }}
+          last: 'true'
+
+  publish:
+        description: "Publish a release and the manifest"
+        type: boolean
+        default: true
+  schedule:
+    - cron: "0 3 7 * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: road-data
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      date: ${{ steps.plan.outputs.date }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          PACKS: ${{ inputs.packs }}
+        run: |
+          echo "matrix=$(python3 countries.py --matrix "$PACKS")" >> "$GITHUB_OUTPUT"
+          echo "date=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+
   build:
     needs: plan
     runs-on: ubuntu-latest
@@ -91,9 +229,9 @@ jobs:
           if-no-files-found: error
 
   publish:
-    needs: [plan, build]
+    needs: [plan, build1, build2, build3]
     # Packs that failed keep their published version; the others go out.
-    if: ${{ always() && needs.plan.result == 'success' && (github.event_name == 'schedule' || inputs.publish) }}
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (github.event_name == 'schedule' || inputs.publish) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -3,11 +3,14 @@
 several countries). The app lists them by continent with the names and flags of `countries`.
 
 countries.py              print the table
-countries.py --matrix     the GitHub Actions matrix as JSON (all packs)
-countries.py --matrix CH,LI
+countries.py --matrix             the GitHub Actions matrix as JSON (all packs): one job per large country, the small
+                                  ones bundled into jobs of about the same length
+countries.py --matrix CH,LI       only these packs
+countries.py --matrix CH,LI DIR   only those of them without a finished pack in DIR (the next wave on new machines)
 """
 import json
 import sys
+from pathlib import Path
 
 # Continents in the app's order.
 CONTINENTS = ('europe', 'north-america', 'south-america', 'asia', 'oceania', 'africa')
@@ -244,17 +247,45 @@ def check():
     assert len(BY_ID) == len(REGIONS)
 
 
-def matrix(only=None):
-    wanted = [BY_ID[p.strip().upper()] for p in only.split(',') if p.strip()] if only else list(BY_ID.values())
-    wanted.sort(key=lambda r: (r['id'] not in LARGE, r['id']))
-    return [{'id': r['id'], 'large': r['id'] in LARGE, 'urls': ' '.join(url(p) for p in r['paths'])} for r in wanted]
+# Bytes of published format-1 data one job bundles: about ten minutes on GitHub's machines.
+BUNDLE_BYTES = 6_000_000
+
+
+def weights():
+    """The published size of each pack, a good measure of its build time; an unknown pack counts as a small one."""
+    manifest = Path(__file__).resolve().parent / 'manifest.json'
+    packs = json.loads(manifest.read_text(encoding='utf-8'))['packs'] if manifest.exists() else {}
+    return {pack: (packs.get(pack) or {}).get('size', 200_000) + 100_000 for pack in BY_ID}
+
+
+def matrix(only=None, done=None):
+    wanted = [p.strip().upper() for p in only.split(',') if p.strip()] if only else list(BY_ID)
+    unknown = [p for p in wanted if p not in BY_ID]
+    if unknown:
+        sys.exit('unknown packs: ' + ', '.join(unknown))
+    if done is not None:
+        wanted = [p for p in wanted if not (Path(done) / f'roads-{p}-v1.bin').exists()]
+    weight = weights()
+    wanted.sort(key=lambda p: (p not in LARGE, -weight[p], p))
+    small = [p for p in wanted if p not in LARGE]
+    count = max(1, round(sum(weight[p] for p in small) / BUNDLE_BYTES)) if small else 0
+    bundles, load = [[] for _ in range(count)], [0] * count
+    for pack in small:
+        # The largest first into the emptiest bundle: they end at about the same time.
+        n = load.index(min(load))
+        bundles[n].append(pack)
+        load[n] += weight[pack]
+    jobs = [([p], True) for p in wanted if p in LARGE] + [(b, False) for b in bundles if b]
+    return [{'name': packs[0] if len(packs) == 1 else f'{packs[0]} +{len(packs) - 1}', 'packs': ','.join(packs), 'large': large}
+            for packs, large in jobs]
 
 
 check()
 
 if __name__ == '__main__':
     if len(sys.argv) >= 2 and sys.argv[1] == '--matrix':
-        print(json.dumps({'include': matrix(sys.argv[2] if len(sys.argv) > 2 else None)}))
+        print(json.dumps({'include': matrix(sys.argv[2] if len(sys.argv) > 2 else None,
+                                            sys.argv[3] if len(sys.argv) > 3 else None)}))
     else:
         for pack, continent, paths, countries in REGIONS:
             print(pack, continent, ','.join(countries), ' + '.join(paths))

@@ -21,6 +21,7 @@ Usage: build_pack.py CC YYYY-MM-DD raw/<extract>-latest.osm.pbf [more extracts o
 
 Code MIT, data ODbL 1.0 (© OpenStreetMap contributors).
 """
+import concurrent.futures
 import hashlib
 import json
 import math
@@ -30,6 +31,12 @@ import struct
 import subprocess
 import sys
 import zlib
+
+try:
+    # Several times faster than `json` and the same values (31.12.2026); without it the build only takes longer.
+    from orjson import loads
+except ImportError:
+    from json import loads
 
 FORMAT_VERSION = 1
 FORMAT_LABELS = 2       # format 1 plus names, numbers and label-only pieces (README)
@@ -239,12 +246,14 @@ def filtered_features(country, pbfs, work):
     return lines
 
 
-def read_features(lines):
-    with open(lines, encoding="utf-8") as handle:
+def read_features(lines, geometry):
+    """The features that may have this geometry („Point“ or „LineString“). The file is read three times, so a line
+    without the word is not parsed at all; the callers still check the geometry itself."""
+    word = f'"{geometry}"'.encode()
+    with open(lines, "rb") as handle:
         for line in handle:
-            line = line.strip().lstrip("\x1e")
-            if line:
-                yield json.loads(line)
+            if word in line:
+                yield loads(line.strip().lstrip(b"\x1e"))
 
 
 def sign_kind(tags):
@@ -319,14 +328,14 @@ def place_signs(lines, stats):
     (kind, lon, lat), the point indices each road must keep, and points to add to roads (a sign moved into
     the smaller road at a junction): road number -> [(after index, (lon, lat))]."""
     signs = {}
-    for feature in read_features(lines):
+    for feature in read_features(lines, "Point"):
         geometry = feature.get("geometry") or {}
         if geometry.get("type") == "Point":
             kind = sign_kind(feature.get("properties") or {})
             if kind is not None:
                 signs[tuple(geometry["coordinates"])] = {"kind": kind, "ways": []}
     roads = 0
-    for feature in read_features(lines):
+    for feature in read_features(lines, "LineString"):
         geometry = feature.get("geometry") or {}
         if geometry.get("type") != "LineString" or len(geometry["coordinates"]) < 2:
             continue
@@ -430,8 +439,8 @@ class PackWriter:
 
     def write(self, country, data_date, out_dir):
         keys = sorted(self.cells)
-        blocks = []
-        for key in keys:
+
+        def block_of(key):
             entry = self.cells[key]
             body = bytearray()
             if self.version >= FORMAT_LABELS:
@@ -441,7 +450,11 @@ class PackWriter:
                     body += varint(len(encoded)) + encoded
             body += varint(entry["road_count"]) + bytes(entry["roads"]) + varint(entry["sign_count"]) + bytes(entry["signs"])
             compressor = zlib.compressobj(9, zlib.DEFLATED, -15)
-            blocks.append(compressor.compress(bytes(body)) + compressor.flush())
+            return compressor.compress(bytes(body)) + compressor.flush()
+
+        # zlib works outside Python's lock: all cores compress, the order stays the keys'.
+        with concurrent.futures.ThreadPoolExecutor(os.cpu_count() or 2) as pool:
+            blocks = list(pool.map(block_of, keys, chunksize=64))
         header = b"TSRD" + struct.pack("<BH2s10sI", self.version, CELL_E5, country.encode(), data_date.encode(), len(keys))
         index_size = len(keys) * 16
         offset = len(header) + index_size
@@ -474,7 +487,7 @@ def build(country, pbfs, data_date, out_dir="dist", work="work"):
             writer.add_sign(kind, lon, lat)
         stats["signs"] += 1
     road = -1
-    for feature in read_features(lines):
+    for feature in read_features(lines, "LineString"):
         tags = feature.get("properties") or {}
         geometry = feature.get("geometry") or {}
         if geometry.get("type") != "LineString" or len(geometry["coordinates"]) < 2:
