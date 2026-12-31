@@ -30,6 +30,7 @@ MANIFEST = B / 'manifest.json'
 MIN_APP_VERSION = '1.1.17'
 FORMAT = 1
 FORMAT_LABELS = 2
+SIGNS_ON_ROADS = '2026-11-10'   # from this data date on every sign is a point of a road (README, pack format 1)
 
 
 def sha256(data):
@@ -91,7 +92,9 @@ def publish(dry_run, dist):
             print(f'{country}: empty, skipped')
             continue
         previous = manifest['packs'].get(country) or {}
-        if previous.get('size') and len(data) < previous['size'] * 2 / 3:
+        # Packs before SIGNS_ON_ROADS still carry the signs off the roads: a small country's pack is mostly those, so
+        # its size says nothing (31.12.2026: eight countries, among them Sudan, stayed at November for that reason).
+        if previous.get('size') and previous['dataDate'] >= SIGNS_ON_ROADS and len(data) < previous['size'] * 2 / 3:
             # A broken or cut extract: the published pack stays.
             print(f'{country}: {len(data)} bytes against {previous["size"]} published, skipped')
             continue

@@ -12,9 +12,13 @@ Road data for the Tespit app, built from OpenStreetMap: speed limits, overtaking
   of its own beyond this repository. The user picks the countries in the app; nothing loads by itself.
 - **Build:** `.github/workflows/build.yml` builds every pack on GitHub's machines, monthly on the 7th or by hand
   (Actions → Build road packs, optionally only some pack ids), and publishes the changed ones as one release.
+  Small countries share a machine (39 jobs instead of 199). Geofabrik refuses some of GitHub's machines for hours:
+  such a machine gives up after 15 seconds, and what is still missing goes to other machines in a second and third
+  wave. The run fails only if a pack is missing after the third.
   A pack that comes out empty, or more than a third smaller than the published one, is not published.
-- **Scripts:** `countries.py` (the packs, their continents and extracts), `build_pack.py` (osmium filter and
-  export, simplify, cut, pack), `read_pack.py` (reads a pack back like the apps), `publish.py` (release and
+- **Scripts:** `countries.py` (the packs, their continents and extracts, how they share machines),
+  `build_bundle.py` (loads and builds one machine's packs), `build_pack.py` (osmium filter and export, simplify,
+  cut, pack), `read_pack.py` (reads a pack back like the apps), `publish.py` (release and
   manifest, emergency switch), `update.py` (single packs on a Mac).
 - **What is not in it:** limits that change with time or weather (`maxspeed:conditional`, variable signs),
   walking pace and unknown values. An OSM limit can be wrong or missing; the sign on the road applies.

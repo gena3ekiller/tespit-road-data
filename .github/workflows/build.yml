@@ -164,6 +164,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           ls -la dist
+          git pull --rebase origin main
           python3 publish.py --dist dist
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
