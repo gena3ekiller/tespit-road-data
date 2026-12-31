@@ -427,11 +427,16 @@
    "countries": [
     "CF"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-CF-v1.bin",
-   "sha256": "ea23e081ef330ffd705a8536d6a0a1492f0d5063e9e4e4119f94d564f70325fc",
-   "size": 1484,
-   "tag": "data-2026-11-07"
+   "sha256": "576250437b37b9c5f66a8178a54f60a52ed8da2902f52297b71aa023b76e5701",
+   "size": 877,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-CF-v2.bin",
+    "sha256": "7adf5722281c64f6cacabcaee46e5cd690cb49622bb5a94b82d73a0454c22f96",
+    "size": 261035
+   }
   },
   "CG": {
    "continent": "africa",
@@ -600,11 +605,16 @@
    "countries": [
     "CV"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-CV-v1.bin",
-   "sha256": "f2a96e6e591f5bd6a5b1ae71b0d525b77dcdb05bdcd12c43a04d202464f8e8e5",
-   "size": 4680,
-   "tag": "data-2026-11-07"
+   "sha256": "696a425f3e09d97c66545f5ccffd14b3f2a2bbef970e4c82d3194d313bf768c7",
+   "size": 2512,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-CV-v2.bin",
+    "sha256": "a79fe978b2485bfd4e3e36ece06c141740bde6f62c729fe72635c2ac22faa314",
+    "size": 52141
+   }
   },
   "CY": {
    "continent": "europe",
@@ -659,11 +669,16 @@
    "countries": [
     "DJ"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-DJ-v1.bin",
-   "sha256": "9fdb7dc6e2e439bdb4b37647ecdccc2815aae629cc01da9e119dacd754670ad7",
-   "size": 2118,
-   "tag": "data-2026-11-07"
+   "sha256": "63e803f176ce10ed01f19cd4f55b9c10e10320860dc8385e89f40153dcea5908",
+   "size": 1394,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-DJ-v2.bin",
+    "sha256": "2731c3b4be554f84f7982c68ed65c492d429ab08c2e728c319b1d97cd97b641b",
+    "size": 38975
+   }
   },
   "DK": {
    "continent": "europe",
@@ -767,11 +782,16 @@
    "countries": [
     "ER"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-ER-v1.bin",
-   "sha256": "a743c0068bb7b331a17d4e1db8200bb2f89afcd283ab17211da1fbd636761f23",
-   "size": 843,
-   "tag": "data-2026-11-07"
+   "sha256": "fa9e0849aa9c7fbaf019b1afd8104c1382ed0e624ee7bcb6f6ac16f2fee440a6",
+   "size": 179,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-ER-v2.bin",
+    "sha256": "397df85a3ebb4333a0bdcd02462c18fb66c61ab3e0ada00cebd2e0157efcc8b2",
+    "size": 89316
+   }
   },
   "ES": {
    "continent": "europe",
@@ -842,11 +862,16 @@
    "countries": [
     "FM"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-FM-v1.bin",
-   "sha256": "51058417951dbc74ad2baf99c20f1177a4a9a990943b83e03b776238d724dddf",
-   "size": 137,
-   "tag": "data-2026-11-07"
+   "sha256": "aad176d90a4383c7f16ac3349f23502291cdcadf721f6b75d3a93df6e50a4e66",
+   "size": 52,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-FM-v2.bin",
+    "sha256": "d79a0f612b34ff8324c71f295d371f19c234958376dfd7ffcab8d856162c221f",
+    "size": 70
+   }
   },
   "FO": {
    "continent": "europe",
@@ -1433,11 +1458,16 @@
    "countries": [
     "KP"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-KP-v1.bin",
-   "sha256": "d8a190369b17a167ed7c683f45b854774c01771d4ba472f4110995e036d545da",
-   "size": 33433,
-   "tag": "data-2026-11-07"
+   "sha256": "14c2ed9519c7493ba61f0016ce9dcfd9dc7955f66db1540b0e70bad49536c78a",
+   "size": 3590,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-KP-v2.bin",
+    "sha256": "2623bbe44be639598652ac3095401d2a5e3f4ed9055ca3fb352769b13c91bbd6",
+    "size": 459648
+   }
   },
   "KR": {
    "continent": "asia",
@@ -2422,11 +2452,16 @@
    "countries": [
     "SD"
    ],
-   "dataDate": "2026-11-07",
+   "dataDate": "2026-12-31",
    "file": "roads-SD-v1.bin",
-   "sha256": "d02b893f3e5e688cb5d087a49dcbe5f8671030126d7a9bcfecc1be14d82d5215",
-   "size": 28309,
-   "tag": "data-2026-11-07"
+   "sha256": "1a7c7a241470b6fd1bda78911006f738d3aab6b280e0a32404b7c2c1180246ef",
+   "size": 15955,
+   "tag": "data-2026-12-31.2",
+   "v2": {
+    "file": "roads-SD-v2.bin",
+    "sha256": "50b09f83c48151b2232dc30b31c21e1b81502647e889b897b5c153bf8dfce7de",
+    "size": 52294
+   }
   },
   "SE": {
    "continent": "europe",
