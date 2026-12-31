@@ -139,15 +139,15 @@
    "countries": [
     "AU"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-AU-v1.bin",
-   "sha256": "3f43a3058bd4a66c6e2411767f5cf23b7b20192c5cae483a5bbc862771cb76b2",
-   "size": 10758863,
-   "tag": "data-2026-12-20",
+   "sha256": "f20040f2322ec4feb0668fc66a3ddcab694d7b4752c33d7dfc0d3bd6da85c60a",
+   "size": 10797686,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-AU-v2.bin",
-    "sha256": "d11164c30217216d301a1abaf502e26ce0c431aec6543d546acf3dcf058a0783",
-    "size": 14783614
+    "sha256": "80732e512f450d6a5a6196b55faeeca094c40de6d38ca48038c6d8ca9c3e3499",
+    "size": 14827764
    }
   },
   "AZ": {
@@ -331,14 +331,14 @@
    "countries": [
     "BT"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-BT-v1.bin",
-   "sha256": "e55a04fa6c420f83bf654a6662b504076a356453e78724625223cab948db3a0e",
+   "sha256": "ecdc34c1005f136e1c8d2bfda43678230c6988e2fbefc802aeb80c097fb4b9a2",
    "size": 33970,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-BT-v2.bin",
-    "sha256": "4f8436f0719b59337f702a58c61c70c9ee06ddefd3b0bc9111bcf8afa6044cac",
+    "sha256": "b56a82c54bcb259a17401f3f31168173d33ac4a6b0e5a243a1bab016916809c9",
     "size": 142603
    }
   },
@@ -470,15 +470,15 @@
    "countries": [
     "CI"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-CI-v1.bin",
-   "sha256": "391d457e11eaee055f718b2ac7a69556b2afbcf54f5faf7397b4f85cd54d8f8e",
+   "sha256": "40b5a4f4a6c16b53ede5545e822137509d577b74f3113f6d8d618ccc6027b375",
    "size": 69505,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-CI-v2.bin",
-    "sha256": "926005b6e33bb1d2ce6187a6462e7ea2dddadba8235d74b47e5562f7cbbfb250",
-    "size": 300139
+    "sha256": "738061ff5886506b604d7a2446164253ecf7740dccb0d7506e42ae6c371a5d92",
+    "size": 300170
    }
   },
   "CK": {
@@ -552,15 +552,15 @@
    "countries": [
     "CO"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-CO-v1.bin",
-   "sha256": "a3fb36e38eaab301f0e71ccbed3e2658cd0d2352cdfa6942e9c8ff6369518fc6",
-   "size": 1006295,
-   "tag": "data-2026-12-20",
+   "sha256": "d921531bff9538c7fc4654906b93e84721788225eb0d2e68eb220941ac9d5734",
+   "size": 1007175,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-CO-v2.bin",
-    "sha256": "995aba56df06961399b3fe3b9e2e034d16822dc6b4e65b488b578cee635b03f9",
-    "size": 2016944
+    "sha256": "603728934190446802489671d9f97e3ad8ede9ce12b1034c58f3e87bfe37b0f8",
+    "size": 2019204
    }
   },
   "CR": {
@@ -627,15 +627,15 @@
    "countries": [
     "CZ"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-CZ-v1.bin",
-   "sha256": "540152d88a846eed3852b62ea9fc4d342644628461370c0d149ed830fbb4a505",
-   "size": 2594124,
-   "tag": "data-2026-12-20",
+   "sha256": "64adc57df94942591c6f3c1af771517863d86ccae5ed15fd25b08fdb8199b2ae",
+   "size": 2598890,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-CZ-v2.bin",
-    "sha256": "6f42d100dd6ec58bbb2e8b7d8b85ebe71999bb3e67228fff1603b815e93a957d",
-    "size": 4716106
+    "sha256": "975a4eafbc34c0d48cb040332b095bb527e37ec60f2111c10212187c3cadddc9",
+    "size": 4719334
    }
   },
   "DE": {
@@ -643,15 +643,15 @@
    "countries": [
     "DE"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-DE-v1.bin",
-   "sha256": "16b16ab9795f6daef7979f55d805f90bce98c586346316b4cf65d0efd67cd090",
-   "size": 30299004,
-   "tag": "data-2026-12-20",
+   "sha256": "2ddac54bc3c6c4aee45279ed3b1eecb17838955d8e8150ce478e6229535651bc",
+   "size": 30339447,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-DE-v2.bin",
-    "sha256": "96c59a1e2dae5730bcef50caa12a86d7825b37ac29293bfacc020be7a2f86063",
-    "size": 43494825
+    "sha256": "ddb506d93aee872f3f0e5ba864d662c4be0a90470371bc367959cdb568275f73",
+    "size": 43534747
    }
   },
   "DJ": {
@@ -853,15 +853,15 @@
    "countries": [
     "FO"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-FO-v1.bin",
-   "sha256": "e9ceb7516ecc501d9351633b4c945e3392fe3d3b5a351325f00492273a949cc6",
-   "size": 29902,
-   "tag": "data-2026-12-20",
+   "sha256": "e980370618f4e4b2d93131ccce11db2650d731c7634302d3790d88b462f621e4",
+   "size": 29910,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-FO-v2.bin",
-    "sha256": "27835308eb207436a7cc23e9de7f5c6be2e936c6fc9ed87600948d76efb83278",
-    "size": 47778
+    "sha256": "5e97cd74a0f58869bccacf03dfa7142ebb6ddcec1c78f0597e01ecc5421a9a1e",
+    "size": 47831
    }
   },
   "FR": {
@@ -917,15 +917,15 @@
    "countries": [
     "GE"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-GE-v1.bin",
-   "sha256": "8fae885840dd5c80471e4c4ecb6c3ba152cc8fbf3953a359fff095f941021c6b",
-   "size": 296814,
-   "tag": "data-2026-12-20",
+   "sha256": "d83f3b159bb457c9d93dfb3c9ed3f0ee31b4076ca12b2cc5f6dbf739a1ced269",
+   "size": 297832,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-GE-v2.bin",
-    "sha256": "cb5c852235189c417ffec4aa2ac2a3816a52148296ad0c0df4efc0d5f42b4691",
-    "size": 590341
+    "sha256": "d93a7d304c3927fbefa6d8b635cd0962754a0dc0f817aa2587179f0a40d5a55d",
+    "size": 591406
    }
   },
   "GF": {
@@ -933,15 +933,15 @@
    "countries": [
     "GF"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-GF-v1.bin",
-   "sha256": "8ea082baf0b9a34ff45cf96a124cfa1cea7f7c1fc948aee102f8a8d6fd7a506d",
-   "size": 54153,
-   "tag": "data-2026-12-20",
+   "sha256": "69a8ba1887764045ad15827ca5cf53247d0b7be293173f9ca7d9bf3fd1b353b1",
+   "size": 54162,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-GF-v2.bin",
-    "sha256": "e4fe8c9d2b5776ddb62c1b77c74d63f4d2903951be66d74114882817e4c50bc9",
-    "size": 72238
+    "sha256": "940ed642e8f29332c5acaa3afecd6e8d6252502ebcace9affd3a99c1256d3635",
+    "size": 72245
    }
   },
   "GG": {
@@ -982,14 +982,14 @@
    "countries": [
     "GL"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-GL-v1.bin",
-   "sha256": "497975ddca258d81887e85754722d1d25f31278a2b2b19305978e9761eff498a",
+   "sha256": "3e74fd7ad43dafb34fe0dcd0d5a3b7764089f332f71211c03b223123f978b94e",
    "size": 2912,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-GL-v2.bin",
-    "sha256": "ab3290b558fcffcc448d637ac1bbb8c75a4659b6b65f257bacb77a7705efeeb2",
+    "sha256": "901ba19789ada0d94847fbbfa62018125d8ba6d3e67a107aad0a925dc3671f29",
     "size": 3853
    }
   },
@@ -1014,15 +1014,15 @@
    "countries": [
     "GP"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-GP-v1.bin",
-   "sha256": "8504b8dab49596fb4395b8f0150aec3dd2ac6529ba5c09cac89b95addfdecfd5",
-   "size": 58194,
-   "tag": "data-2026-12-20",
+   "sha256": "a7bdd8c979b6ba77bea6a2d58b6cb4f1a5bc4b193f4a1c86271a590380feb500",
+   "size": 58184,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-GP-v2.bin",
-    "sha256": "8237709976cf6c0e201c094ae9af42dcc263e78a925261a214e6b0631f0fe2eb",
-    "size": 100228
+    "sha256": "e0e40c52298acaddf3fe9124c019af9ab0bc406a281aaaf8e102039c58e7cf22",
+    "size": 100212
    }
   },
   "GQ": {
@@ -1030,15 +1030,15 @@
    "countries": [
     "GQ"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-GQ-v1.bin",
-   "sha256": "56feaba42478db77bab7c870983e92a8c7af4f47c62b94bb84d17fed7f6e47fe",
+   "sha256": "23820709ea2528d508f5a3c65e91f8beb69532b52563000d7ed5090595d26ba4",
    "size": 2096,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-GQ-v2.bin",
-    "sha256": "295ae8169f8965adfca3672dbd2b089fa3803bd86090b695a373c8ab946859d5",
-    "size": 21388
+    "sha256": "e9f94e81057751b552d94fcd878cada3fa71cdd6c1d38b9fe827c0e39df1518c",
+    "size": 21390
    }
   },
   "GR": {
@@ -1337,15 +1337,15 @@
    "countries": [
     "JP"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-JP-v1.bin",
-   "sha256": "b875c6a26dea1e0128e3c1153404b36a89a30c7bee578dd1e415132c1729037a",
-   "size": 4295012,
-   "tag": "data-2026-12-20",
+   "sha256": "0049e835cb654b5e24452fc1934b424f77380be7367f6bd8eaacbc995f87f226",
+   "size": 4303433,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-JP-v2.bin",
-    "sha256": "19e85eb34d111f0484c1994be708d12f6617707b4a4fb9db134e6b551b589c0e",
-    "size": 13171931
+    "sha256": "2ff544300c4f021ca3a300e57ae55ab890b1671dea926693a8b8bfc9333ed3fa",
+    "size": 13164735
    }
   },
   "KE": {
@@ -1353,15 +1353,15 @@
    "countries": [
     "KE"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-KE-v1.bin",
-   "sha256": "b7711031a698404d3282df0ce8f06240f52906c6ee6273ae5f347ead095b1c5c",
-   "size": 187766,
-   "tag": "data-2026-12-20",
+   "sha256": "e6990d3b0019d8f2ac29e3628d4ab59b7333d08d2078cc0268fbeb7109b50540",
+   "size": 187764,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-KE-v2.bin",
-    "sha256": "e1b8ded1483e36ab3973588deee31eec0267532182da004a08e737beec24dfa0",
-    "size": 1068211
+    "sha256": "f1f2bbd45761f2f6b90b961d5cded0d380c6c492c002c2f6fed6d842376753b6",
+    "size": 1068194
    }
   },
   "KG": {
@@ -1540,14 +1540,14 @@
    "countries": [
     "LR"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-LR-v1.bin",
-   "sha256": "4bad4b397fcd6d3f0aae46bcd15367401b8004988395ed09008e8c95b8669110",
+   "sha256": "8fad28a87d30032756b58b150979dff0894a4e5c20db5050553ae5b9d81a7774",
    "size": 6712,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-LR-v2.bin",
-    "sha256": "28de28933743287835b3afd495b9259d4d9950b134ee862862b75dbacedab926",
+    "sha256": "7a144a2aeab58e194fdca23cd26962905bb82a71fcdb4e203035b388a257ddf7",
     "size": 31382
    }
   },
@@ -1572,15 +1572,15 @@
    "countries": [
     "LT"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-LT-v1.bin",
-   "sha256": "21c1f1d405c1fbe42a35aa78efff1d79b1c3ef683ee7089167cb86558f25f427",
-   "size": 933499,
-   "tag": "data-2026-12-20",
+   "sha256": "e4e5368b1d5c8152edf7f71000b62883531132c47a63f5dd28afa57940c38f79",
+   "size": 933580,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-LT-v2.bin",
-    "sha256": "15021abd772a219c51ea1bc26385bc4196848786272594d7ee01a68e7b6268c9",
-    "size": 1551609
+    "sha256": "cdb92fc6ee04e46f0cec4586303f1587e7b01e8b42731d380dcd4df74f4dfe74",
+    "size": 1551644
    }
   },
   "LU": {
@@ -1684,15 +1684,15 @@
    "countries": [
     "ME"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-ME-v1.bin",
-   "sha256": "72487dd177ebc7e1394f3aeef230be96622c43a77cb9069abd247ffba46db0fb",
-   "size": 139918,
-   "tag": "data-2026-12-20",
+   "sha256": "4a7f19df990cea24844482eddbfa277980e4edbd69a79609d4b2c5e72d62a608",
+   "size": 139922,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-ME-v2.bin",
-    "sha256": "4d3b6b46c3d7699cf8a54edb0f632f40fba805dd249e40f8ec094a6484815457",
-    "size": 205936
+    "sha256": "608a98cda29eb531a1ae8b9b0c5017f6e50a17a1d95a79cbe5afbd48ba42b9d5",
+    "size": 205903
    }
   },
   "MG": {
@@ -1764,15 +1764,15 @@
    "countries": [
     "MM"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-MM-v1.bin",
-   "sha256": "48031b920462ce9b3c2163455bc9eee5ab9ca65c16687cb20e38bdef2cdb1c20",
-   "size": 141437,
-   "tag": "data-2026-12-20",
+   "sha256": "bdb42f2b3fe01942d1fb9f1b9b01c1d25ab059deab9148f480a5e073ba938d3f",
+   "size": 141442,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-MM-v2.bin",
-    "sha256": "e5d96315fa3eb9975d1d0580c2a49b3e205408ade09568ee595743bca1aa025f",
-    "size": 997437
+    "sha256": "a3165bf76c4bf68ecd8900d1a55e877b5b95696bdc0377c024e94b0bfbeba8a3",
+    "size": 997497
    }
   },
   "MN": {
@@ -1828,15 +1828,15 @@
    "countries": [
     "MT"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-MT-v1.bin",
-   "sha256": "aa45fefb26f2471c3f3b5771086b3e5dc25dca090673879e397624dfc21216cf",
-   "size": 57769,
-   "tag": "data-2026-12-20",
+   "sha256": "5a2d474dd912f0817dc6e082dd19f53c05a1bad952e07aace51960409fddca22",
+   "size": 57822,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-MT-v2.bin",
-    "sha256": "4531d7ec5b365378b56946667f2f75a9f403ebdb11a0913192fc7357efd68b26",
-    "size": 105306
+    "sha256": "88bfe8a4c2b451f49141d84280dd85939e3cf852029bb2e0a0bb21598fd696b7",
+    "size": 105345
    }
   },
   "MU": {
@@ -1876,15 +1876,15 @@
    "countries": [
     "MW"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-MW-v1.bin",
-   "sha256": "4204114de76fccc9c4f82bd1d62712d7ab91862e76ab4f06f41e2ece60d456a1",
+   "sha256": "dce046211ee8fff862d0e5e74d73db32652c746f54c5df04333a7d87ea46464b",
    "size": 41505,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-MW-v2.bin",
-    "sha256": "f64c1c63e7ff3396d466d90557bef17a20a18f5fa2a57928912a7ef3ad403d5e",
-    "size": 323797
+    "sha256": "62ddfa072f0a2ec83916ee7c3a12c292814f1f32777e427189aa6737c7679ca0",
+    "size": 323817
    }
   },
   "MX": {
@@ -1892,15 +1892,15 @@
    "countries": [
     "MX"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-MX-v1.bin",
-   "sha256": "fb77055f9b4ff3b5c185bd47399aa06100cad5ac4347285ed2276f373b8367e4",
-   "size": 3220601,
-   "tag": "data-2026-12-20",
+   "sha256": "9dea8e11df7f7dfdd25450c69cea5b2647b8fef5fdcedf15a5c90232ac0d7cb7",
+   "size": 3223031,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-MX-v2.bin",
-    "sha256": "048b6a7a4f088cbf385be77c7f3efdeeba9838f6cc1fd5c7003328059bf12dc5",
-    "size": 6415200
+    "sha256": "754d8e25c0c4e46389dd20da5ef6d0d644d938a732cd3a09d69db2f5a55d07aa",
+    "size": 6418457
    }
   },
   "MY": {
@@ -1926,15 +1926,15 @@
    "countries": [
     "MZ"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-MZ-v1.bin",
-   "sha256": "733694f8a4827ba529d156bfe0b020d2af7812047d3f289395394952529b4176",
-   "size": 68565,
-   "tag": "data-2026-12-20.2",
+   "sha256": "38df5a10b34ba0b685e1d093a650341695244e1abaf757a02dc7566c82ababf3",
+   "size": 68614,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-MZ-v2.bin",
-    "sha256": "20888689cfd44f9bad0c42393909aca54c9f531e613389d7475cb4c0cb555631",
-    "size": 788977
+    "sha256": "d18730465ed4a449a35de6a5443779648a14e638a4e818d28cd98ea2bc3ca8af",
+    "size": 789033
    }
   },
   "NA": {
@@ -2054,15 +2054,15 @@
    "countries": [
     "NP"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-NP-v1.bin",
-   "sha256": "9d1175524268f8de7d40be535adac3edb96b8c43ca261726c809973f4276db03",
-   "size": 145728,
-   "tag": "data-2026-12-20",
+   "sha256": "96c68b82f5a8e4f377a99b8358c9fb7601cfec71020c83c9c80776afb9615467",
+   "size": 145976,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-NP-v2.bin",
-    "sha256": "849575ae3a33a66349822c426aeb4f3b972849fcdd1a5d8ec3dcf5faf6c1de52",
-    "size": 2082361
+    "sha256": "fd0e544e19de02d30eb9a3d6d1dae77f8ae663520eb68021e6161439b9cc4039",
+    "size": 2083386
    }
   },
   "NR": {
@@ -2230,15 +2230,15 @@
    "countries": [
     "PR"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-PR-v1.bin",
-   "sha256": "d8b9e8036cfbb7d2ce6363002203871f1b0df8e6e610b9eb8bc0983c50c42bf2",
+   "sha256": "17329d6cdf3d42c20fd6d86ea3855aaff713abb200c1ebf8cf01be2a5ab5fa81",
    "size": 52311,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-PR-v2.bin",
-    "sha256": "9ea0279f4c26e51e2f6394da46c759612caf7d92f2a3588d61ea58fa2e01101f",
-    "size": 492348
+    "sha256": "4c8479a7667e736c7500772b67ade3329aa85777c0150e212129b5f87f472d52",
+    "size": 492276
    }
   },
   "PT": {
@@ -2273,15 +2273,15 @@
    "countries": [
     "PY"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-PY-v1.bin",
-   "sha256": "2c7240975814222a426148bf613dc7f5eedd9caeb74037ad52b0572363757ed9",
-   "size": 302213,
-   "tag": "data-2026-12-20",
+   "sha256": "f6cc6276d8f7ce30b10ffda54cbd3c56756e2f403a2da95f737f40fbd95667a8",
+   "size": 302635,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-PY-v2.bin",
-    "sha256": "278a79443f8c849e3d4585c74e0d5ce721115e06b275ba264e76762ec740b12e",
-    "size": 690406
+    "sha256": "8e8b33a0bef1f0c4f44e7d32a514228bbee63adab0c59510dc4c11d2156bfc3e",
+    "size": 690980
    }
   },
   "RE": {
@@ -2449,14 +2449,14 @@
    "countries": [
     "SH"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-SH-v1.bin",
-   "sha256": "5a37c4c41086cfd1159b299118a7244578eb04c4707b326edde2d159090e01df",
+   "sha256": "9d089c50462892aebdb0abcbfab473d441d3cea169a33313cff0e041b100344b",
    "size": 477,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-SH-v2.bin",
-    "sha256": "ad62b6da065a582d6ec7e46e947600a113627369b90c84b9c8b8b6df37a5fbe5",
+    "sha256": "c2fdd8e796a71e4c23baf2cff725c866872f59488af94338be4c8d4902276e85",
     "size": 702
    }
   },
@@ -2481,15 +2481,15 @@
    "countries": [
     "SK"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-SK-v1.bin",
-   "sha256": "cb92d0f0d4bb491717f910047d45a9362666b7e7696b1879d31e72f6ed0fb00e",
-   "size": 1044957,
-   "tag": "data-2026-12-20",
+   "sha256": "a87d0dc2ff2b8fcb3990dae85a8cabefc0b7c115e8b058af55fd068d5f7a53e0",
+   "size": 1046312,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-SK-v2.bin",
-    "sha256": "6bf5ec7907f2670b75009f62e93366c8d2a39684c96e49ba2af792eb216e76cf",
-    "size": 1581108
+    "sha256": "6a6b7d92d43416bfe8102974ca78c708ca1644246ece2539a194fcf36bbc1574",
+    "size": 1583352
    }
   },
   "SL": {
@@ -2690,15 +2690,15 @@
    "countries": [
     "TJ"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-TJ-v1.bin",
-   "sha256": "8c84cb02982d9df252dc7c92ed9c2845208dbea32abc1ac8bb63b358f8eba59a",
-   "size": 75936,
-   "tag": "data-2026-12-20",
+   "sha256": "ec4d4729de92ae1bf0e14d28a58944ac96d29bdd1e50dc929f00654406fc28a4",
+   "size": 76013,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-TJ-v2.bin",
-    "sha256": "4a3a2afbfe2d3e8c34795f1b813ca4e8034e7991fb699abba9e87bedef0661c9",
-    "size": 294958
+    "sha256": "b469c4a4b50426f56c31866349df1f0f50421cd31aa6c83c7c29fe165ae738cb",
+    "size": 295059
    }
   },
   "TL": {
@@ -2706,14 +2706,14 @@
    "countries": [
     "TL"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-TL-v1.bin",
-   "sha256": "b5ed2f67d77c0e6739171463c95237999244951109c006f240e3d37e24773918",
+   "sha256": "e0ce9da0756ec7a6fd7cc83531ffd6e7ccd3e970ade0fd24b3d0f3fcbad01ee9",
    "size": 6900,
-   "tag": "data-2026-12-20",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-TL-v2.bin",
-    "sha256": "67947bbbdfeb2a69a4da6bee6506fc5e03a1b88efb92953281e0f69710a8571c",
+    "sha256": "a4583b9662528973dd0a7cb7bc7b58cc7b73e40ec31b73ee24ab8b8ad043eee7",
     "size": 8935
    }
   },
@@ -2722,15 +2722,15 @@
    "countries": [
     "TM"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-TM-v1.bin",
-   "sha256": "512bb0539492662986e331eaf599e3e959deb834e974dbe3dad371bcba408a54",
-   "size": 86095,
-   "tag": "data-2026-12-20.2",
+   "sha256": "b3aff079f4de4759f777736a0aa3de26951fcec01c355338a083483a479cb3a9",
+   "size": 86069,
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-TM-v2.bin",
-    "sha256": "89d9e4bdb829971380dc432613badf985aa92dd606440a6bf24876a629d94ef7",
-    "size": 211898
+    "sha256": "fd5eb54e0d5073e7e70d37675121119309d2f61594de404347b3209b6569fbb0",
+    "size": 212372
    }
   },
   "TN": {
@@ -2930,14 +2930,14 @@
    "countries": [
     "VI"
    ],
-   "dataDate": "2026-12-20",
+   "dataDate": "2026-12-31",
    "file": "roads-VI-v1.bin",
-   "sha256": "cef78ee2d255a9b0306774b6f2146305cb3e7e81ea2ec19b7556ddd813eb4ec2",
+   "sha256": "c333d35a512b8bad41e44272d805326be2d9e8109bf63d05586b645bf2a2671f",
    "size": 10659,
-   "tag": "data-2026-12-20.4",
+   "tag": "data-2026-12-31",
    "v2": {
     "file": "roads-VI-v2.bin",
-    "sha256": "294c1a4bfa3f7d4159bb37ecc596ac4f3bdcaaa364618da29490e6234d395ed1",
+    "sha256": "0f7ad03078cd17b3a5a8f7ad1af513ae6df0e2cbaa3dfe027c4ff99f73859996",
     "size": 30505
    }
   },
